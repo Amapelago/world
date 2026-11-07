@@ -1,5 +1,6 @@
 from typing import TYPE_CHECKING
 
+from BaseClasses import LocationProgressType
 from rule_builder.rules import Has, Or, True_
 from ..CheckIds import shop_check_id, container_check_id, brush_check_id
 from ..Enums.BrushTechniques import BrushTechniques
@@ -119,7 +120,7 @@ locations = {
     RegionNames.NORTHERN_RYOSHIMA_COAST_UMI: {
         "Northern Ryoshima Coast - Kazegami (Whirlwind)": LocData(
             brush_check_id(7), required_items_events=["Northern Ryoshima Coast - Fish Marlin"],
-            type=LocationType.CONSTELLATION),
+            type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED),
         "Northern Ryoshima Coast - Chest after Whirlwind": LocData(
             container_check_id(MapIds.NORTHERN_RYOSHIMA, 0),
             required_items_events=["Northern Ryoshima Coast - Fish Marlin"]),

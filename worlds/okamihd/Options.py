@@ -157,11 +157,11 @@ class AlternativeMistSlowdown(Toggle):
     default = 0
 
 
-# TODO: Add item_groups option description
+# TODO: Add item_groups and filler_pool option description
 class DebugMode(OptionSet):
     """Displays A LOT of information while generating. Only intended for dev use"""
     visibility = Visibility.none
-    valid_keys = ["warps", "item_groups"]
+    valid_keys = ["warps", "item_groups", "filler_pool"]
     valid_keys_casefold = True
 
 

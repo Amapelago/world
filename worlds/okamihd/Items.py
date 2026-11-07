@@ -30,52 +30,86 @@ def create_multiple_items(world: "OkamiWorld", name: str, count: int = 1,
 
 def create_junk_items(world: "OkamiWorld", count: int) -> List[Item]:
     junk_pool: List[Item] = []
-    junk_list: Dict[str, int] = {}
-    ic: ItemClassification
-
-    junk_weights = build_junk_weights_pool(world)
-
-    for name in item_table.keys():
-        ic = item_table[name].classification
-        if ic == ItemClassification.filler:
-            # Weight 1 by default for unknown items, rework this for dynamic_junk_pool
-            junk_list[name] = junk_weights.get(name, 1)
+    junk_categories: Dict[str, int] = {
+        "filler_battle": world.options.FillerBattleItemsRate.value,
+        "filler_health_ink": world.options.FillerHealthInkItemsRate.value,
+        "filler_feedbags": world.options.FillerFeedBagsRate.value,
+        "filler_treasure_cheap": world.options.FillerCheapTreasuresRate.value,
+        "filler_treasure_medium": world.options.FillerMediumTreasuresRate.value,
+        "filler_treasure_expensive": world.options.FillerExpensiveTreasuresRate.value,
+        "filler_fishes": world.options.FillerFishesRate.value,
+        "filler_food": world.options.FillerFoodRate.value
+    }
+    counter: Dict[str, int] = {
+        "filler_battle": 0,
+        "filler_health_ink": 0,
+        "filler_feedbags": 0,
+        "filler_treasure_cheap": 0,
+        "filler_treasure_medium": 0,
+        "filler_treasure_expensive": 0,
+        "filler_fishes": 0,
+        "filler_food": 0
+    }
+    total_amount = 0
 
     for i in range(count):
-        item = world.create_item(world.random.choices(list(junk_list.keys()), weights=list(junk_list.values()), k=1)[0])
+        category = world.random.choices(list(junk_categories.keys()), weights=list(junk_categories.values()), k=1)[0]
+        if "filler_pool" in world.options.DebugMode.value:
+            if category in counter.keys():
+                entry = counter.get(category)
+                entry += 1
+                counter.update({category: entry})
+            else:
+                counter[category] = 0
+
+        item = world.create_item(world.random.choices(list(world.item_name_groups[category]), k=1)[0])
         junk_pool.append(item)
+
+    if "filler_pool" in world.options.DebugMode.value:
+        total_rate = (world.options.FillerBattleItemsRate.value +
+                      world.options.FillerHealthInkItemsRate.value +
+                      world.options.FillerFeedBagsRate.value +
+                      world.options.FillerCheapTreasuresRate.value +
+                      world.options.FillerMediumTreasuresRate.value +
+                      world.options.FillerExpensiveTreasuresRate.value +
+                      world.options.FillerFishesRate.value +
+                      world.options.FillerFoodRate.value)
+        for cat in counter.values():
+            total_amount += cat
+        world.print_debug("filler_pool", "Placed Battle Items rate: " + str(round(
+            (counter.get("filler_battle") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerBattleItemsRate.value) + " -> " + str(round(
+            (world.options.FillerBattleItemsRate.value / total_rate) * 100, 2)) + "% )")
+        world.print_debug("filler_pool", "Placed Health-Ink Items rate: " + str(round(
+            (counter.get("filler_health_ink") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerHealthInkItemsRate.value) + " -> " + str(round(
+            (world.options.FillerHealthInkItemsRate.value / total_rate) * 100, 2)) +"% )")
+        world.print_debug("filler_pool", "Placed Feedbags Items rate: " + str(round(
+            (counter.get("filler_feedbags") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerFeedBagsRate.value) + " -> " + str(round(
+            (world.options.FillerFeedBagsRate.value / total_rate) * 100, 2)) + "% )" )
+        world.print_debug("filler_pool", "Placed Cheap Treasures Items rate: " + str(round(
+            (counter.get("filler_treasure_cheap") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerCheapTreasuresRate.value) + " -> " + str(round(
+            (world.options.FillerCheapTreasuresRate.value / total_rate) * 100, 2)) + "% )" )
+        world.print_debug("filler_pool", "Placed Medium Treasures rate: " + str(round(
+            (counter.get("filler_treasure_medium") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerMediumTreasuresRate.value) + " -> " + str(round(
+            (world.options.FillerMediumTreasuresRate.value / total_rate) * 100, 2)) + "% )" )
+        world.print_debug("filler_pool", "Placed Expensive Treasures Items rate: " + str(round(
+            (counter.get("filler_treasure_expensive") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerExpensiveTreasuresRate.value) + " -> "+ str(round(
+            (world.options.FillerExpensiveTreasuresRate.value / total_rate) * 100, 2)) + "% )")
+        world.print_debug("filler_pool", "Placed Fishes rate: " + str(round(
+            (counter.get("filler_fishes") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerFishesRate.value) + " -> "+ str(round(
+            (world.options.FillerFishesRate.value / total_rate) * 100, 2)) +"% )")
+        world.print_debug("filler_pool", "Placed Food rate: " + str(round(
+            (counter.get("filler_food") / total_amount) * 100, 2)) + "% ( User Input: " + str(
+            world.options.FillerFoodRate.value) + " -> " + str(round(
+            (world.options.FillerFoodRate.value / total_rate) * 100, 2)) + "% )")
+
     return junk_pool
-
-
-def build_junk_weights_pool(world: "OkamiWorld") -> Dict[str, int]:
-    weights = {}
-    for group_name, group_data in get_item_name_groups().items():
-        if group_name.startswith("filler"):
-            match group_name:
-                case "filler_battle":
-                    weight = world.options.FillerBattleItemsRate.value
-                case "filler_health_ink":
-                    weight = world.options.FillerHealthInkItemsRate.value
-                case "filler_feedbags":
-                    weight = world.options.FillerFeedBagsRate.value
-                case "filler_treasure_cheap":
-                    weight = world.options.FillerCheapTreasuresRate.value
-                case "filler_treasure_medium":
-                    weight = world.options.FillerMediumTreasuresRate.value
-                case "filler_treasure_expensive":
-                    weight = world.options.FillerExpensiveTreasuresRate.value
-                case "filler_fishes":
-                    weight = world.options.FillerFishesRate.value
-                case "filler_food":
-                    weight = world.options.FillerFoodRate.value
-                # Weight 0 for unknown filler groups
-                case _:
-                    weight = 0
-
-            for item_name in group_data:
-                weights[item_name] = weight
-
-    return weights
 
 
 def get_item_name_to_id_dict() -> dict:
