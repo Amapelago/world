@@ -170,9 +170,10 @@ class DebugMode(OptionSet):
         - puml: Exports a .puml graph of all regions.
         - rules: Displays logic rules for every location and event. These rules assume you've got access to the parent region
         - item_groups: Displays the item groups and their contents
+        - filler_pool: Displays the rate at which filler items have been placed
     """
     visibility = Visibility.none
-    valid_keys = ["warps","item_groups","puml", "rules"]
+    valid_keys = ["warps","item_groups","puml", "rules","filler_pool"]
     valid_keys_casefold = True
 
 

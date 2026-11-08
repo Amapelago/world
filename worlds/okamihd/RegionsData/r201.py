@@ -1,3 +1,4 @@
+from BaseClasses import LocationProgressType
 from typing import TYPE_CHECKING
 
 from ..CheckIds import container_check_id, brush_check_id, shop_check_id
@@ -86,9 +87,9 @@ locations = {
     RegionNames.SEIAN_CITY_YAMA: {
         "Sei-an City (Commoner's quarter) - Chest after learning Fireburst": LocData(
             container_check_id(MapIds.SEIAN_COMMONERS, 2),
-            required_items_events=["Sei-an City (Commoner's Quarter) - Give golden mushroom to Yama"]),
+            required_items_events=["Sei-an City (Commoner's Quarter) - Give golden mushroom to Yama"], progress_type=LocationProgressType.EXCLUDED),
         "Sei-an City (Commoner's quarter) - Moegami(Fireburst)": LocData(brush_check_id(11), required_items_events=[
-            "Sei-an City (Commoner's Quarter) - Give golden mushroom to Yama"])
+            "Sei-an City (Commoner's Quarter) - Give golden mushroom to Yama"],progress_type=LocationProgressType.EXCLUDED)
 
     },
     RegionNames.SEIAN_CITY_FLOWERS: {
