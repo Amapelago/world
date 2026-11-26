@@ -10,7 +10,7 @@ from .Items import item_table, create_item, create_multiple_items, create_junk_i
     progressive_weapons, create_standard_item, global_local_items, \
     soup_ingredient_local_items, weapons_items, get_item_name_groups
 from .Regions import create_regions, get_region_name
-from .Locations import get_location_names, get_total_locations, get_unfilled_locations_count
+from .Locations import get_location_names, get_total_locations, get_unfilled_locations_count, get_location_name_groups
 from .RegionsData import okami_events, okami_locations, okami_shop_locations
 from .Rules import set_completion_rules
 from .Options import create_option_groups, OkamiOptions, slot_data_options, KarmicTransformers
@@ -47,6 +47,7 @@ class OkamiWorld(World):
     web = OkamiWebWorld()
     local_items = []
     item_name_groups = get_item_name_groups()
+    location_name_groups = get_location_name_groups()
 
     static_precollected_item_names = [
         BrushTechniques.REJUVENATION.value,
@@ -62,6 +63,8 @@ class OkamiWorld(World):
 
         create_regions(self)
         # DEBUG
+        self.print_debug("location_groups",str(self.location_name_groups))
+
         # visualize_regions(self.multiworld.get_region("Menu", self.player),"G:\projets\OkamiAP\worlds\okamihd\docs\OkamiHD.puml")
 
     def create_items(self):

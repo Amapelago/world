@@ -77,65 +77,65 @@ events = {
 }
 locations = {
     RegionNames.STONE_KAMIKI: {
-        "Kamiki Village - Sunrise": LocData(brush_check_id(27), type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED),
+        "Kamiki Village - Sunrise": LocData(brush_check_id(27), type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_kamiki"]),
         # Brush acquisition (bit 27)
     },
     RegionNames.KAMIKI_VILLAGE: {
-        "Kamiki Village - Chest After Mr.Orange Yokai Fight": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 87)),
+        "Kamiki Village - Chest After Mr.Orange Yokai Fight": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 87),location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=87, Feedbag(Seeds)
         "Kamiki Village - Buried Chest near Komuso": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 0),
-                                                             type=LocationType.BURIED_CHEST),
+                                                             type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=0, Traveler's Charm
         "Kamiki Village - Underwater Chest 1": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 16),
-                                                       type=LocationType.UNDERWATER_CHEST_SHALLOW),
+                                                       type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=16, Rabbit Statue
         "Kamiki Village - Underwater Chest 2": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 33),
-                                                       type=LocationType.UNDERWATER_CHEST_SHALLOW),
+                                                       type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=33, Glass Beads
         "Kamiki Village - Underwater chest in lake near Kushi's house": LocData(
-            container_check_id(MapIds.KAMIKI_VILLAGE, 32), type=LocationType.UNDERWATER_CHEST),  # spawn_idx=32, Vase
+            container_check_id(MapIds.KAMIKI_VILLAGE, 32), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc1","locations_kamiki"]),  # spawn_idx=32, Vase
         "Kamiki Village - Hasugami": LocData(brush_check_id(5),
                                              required_items_events=["Kamiki Village - Restore Sakuya's Tree"],
-                                             type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED),  # Brush acquisition (Waterlily)
+                                             type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_kamiki"]),  # Brush acquisition (Waterlily)
         "Kamiki Village - Buried chest in field": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 13),
-                                                          type=LocationType.BURIED_CHEST),
+                                                          type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=13, Dragonfly Bead
         "Kamiki Village - Chest on Ledge": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 9),
-                                                   required_brush_techniques=[BrushTechniques.GREENSPROUT_VINE]),
+                                                   required_brush_techniques=[BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=9, Exorcism Slip S
-        "Kamiki Village - Rafters Lower Chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 11)),
+        "Kamiki Village - Rafters Lower Chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 11),location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=11, Stray Bead
         "Kamiki Village - Rafters Upper Chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 10),
-                                                        power_slash_level=1),  # spawn_idx=10, Glass Beads,
+                                                        power_slash_level=1,location_groups=["locations_arc1","locations_kamiki"]),  # spawn_idx=10, Glass Beads,
         # West Island doesn't require long swim
-        "Kamiki Village - West Island chest ": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 48)),
+        "Kamiki Village - West Island chest ": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 48),location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=48, Dragonfly Bead
         "Kamiki Village - West Island buried chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 54),
-                                                             type=LocationType.BURIED_CHEST),
+                                                             type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=54, Wooden Bear
         "Kamiki Village - Vine Chest by Waterfall": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 50),
                                                             required_brush_techniques=[
-                                                                BrushTechniques.GREENSPROUT_VINE])
+                                                                BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_kamiki"])
     },
     RegionNames.ORANGES_HOUSE: {
         "Kamiki Village - Chest buried in Oranges' house": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 19),
-                                                                   type=LocationType.BURIED_CHEST),
+                                                                   type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=19, Coral Fragment
     },
     RegionNames.KUSHIS_HOUSE: {
         # Kushi's Gift is not a container - it's an event/NPC reward. Keep old ID for now.
         "Kamiki Village - Kushi's Gift": LocData(collected_object_check_id(MapIndexes.KAMIKI_VILLAGE, 11),
                                                  # mapId=3 (KamikiVillage enum index)
-                                                 required_items_events=["Kamiki Village - Repair Kushi's Watermill"],progress_type=LocationProgressType.EXCLUDED),
+                                                 required_items_events=["Kamiki Village - Repair Kushi's Watermill"],progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_kamiki"]),
     },
     RegionNames.KAMIKI_ISLANDS: {
-        "Kamiki Village - East Islands Sun fragment chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 42)),
+        "Kamiki Village - East Islands Sun fragment chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 42),location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=42, Sun Fragment
         "Kamiki Village - East Islands Right Buried Chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 7),
-                                                                    type=LocationType.BURIED_CHEST),
+                                                                    type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=7, Inkfinity Stone
         "Kamiki Village - East Islands Left Buried Chest": LocData(container_check_id(MapIds.KAMIKI_VILLAGE, 8),
-                                                                   type=LocationType.BURIED_CHEST),
+                                                                   type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_kamiki"]),
         # spawn_idx=8, Stray Bead
     }
 }

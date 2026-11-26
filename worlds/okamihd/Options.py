@@ -161,7 +161,7 @@ class AlternativeMistSlowdown(Toggle):
 class DebugMode(OptionSet):
     """Displays A LOT of information while generating. Only intended for dev use"""
     visibility = Visibility.none
-    valid_keys = ["warps", "item_groups", "filler_pool"]
+    valid_keys = ["warps", "item_groups", "filler_pool","location_groups"]
     valid_keys_casefold = True
 
 
