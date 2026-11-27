@@ -143,18 +143,18 @@ locations = {
 # These are added separately and conditionally created based on RandomizeShops option
 shop_locations = {
     RegionNames.KAMIKI_MERCHANT: {
-        "Kamiki Village - Shop Slot 1": LocData(shop_check_id(5, 0), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 2": LocData(shop_check_id(5, 1), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 3": LocData(shop_check_id(5, 2), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 4": LocData(shop_check_id(5, 3), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 5": LocData(shop_check_id(5, 4), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 6": LocData(shop_check_id(5, 5), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 7": LocData(shop_check_id(5, 6), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 8": LocData(shop_check_id(5, 7), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 9": LocData(shop_check_id(5, 8), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 10": LocData(shop_check_id(5, 9), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 11": LocData(shop_check_id(5, 10), type=LocationType.SHOP),
-        "Kamiki Village - Shop Slot 12": LocData(shop_check_id(5, 11), type=LocationType.SHOP),
+        "Kamiki Village - Shop Slot 1": LocData(shop_check_id(5, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 2": LocData(shop_check_id(5, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 3": LocData(shop_check_id(5, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 4": LocData(shop_check_id(5, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 5": LocData(shop_check_id(5, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 6": LocData(shop_check_id(5, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 7": LocData(shop_check_id(5, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 8": LocData(shop_check_id(5, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 9": LocData(shop_check_id(5, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 10": LocData(shop_check_id(5, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 11": LocData(shop_check_id(5, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
+        "Kamiki Village - Shop Slot 12": LocData(shop_check_id(5, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_kamiki"]),
     }
 }
 

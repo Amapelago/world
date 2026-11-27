@@ -161,7 +161,7 @@ class AlternativeMistSlowdown(Toggle):
 class DebugMode(OptionSet):
     """Displays A LOT of information while generating. Only intended for dev use"""
     visibility = Visibility.none
-    valid_keys = ["warps", "item_groups", "filler_pool","location_groups"]
+    valid_keys = ["warps", "item_groups", "filler_pool", "location_groups"]
     valid_keys_casefold = True
 
 
@@ -268,6 +268,24 @@ class FillerFoodRate(Range):
     default = 0
     display_name = "Rate of food items in filler pool"
 
+
+# class ExcludeLocationGroups()
+#   """
+#       Exclude some location group from randomization.
+#       Available groups:
+#       # Per Arc
+#       - locations_arc_1 => Excluding this will make randomization fail
+#       # Per Area
+#       - locations_nagi => Cave of Nagi
+#       - locations_kamiki => Kamiki Village
+#       - locations_hana => Hana Valley
+#       - locations_tsuta => Tsuta Ruins
+#       - locations_dungeons => All dungeon locations (Tusta Ruins, Gale Shrine, Moon Cave, Sunken Ship, Emperor's quarters and body, Inside the water dragon, Oni Island, Yoshpet, Wawku Shrine)
+#       # Per location type
+#
+#
+#
+#
 
 #
 # class PraiseSanity(Choice):
