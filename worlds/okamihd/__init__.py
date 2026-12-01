@@ -63,6 +63,7 @@ class OkamiWorld(World):
 
         create_regions(self)
         # DEBUG
+        self.print_debug("location_groups", "All location groups:"  +str(self.location_name_groups.keys()) )
         self.print_debug("location_groups",str(self.location_name_groups))
 
         # visualize_regions(self.multiworld.get_region("Menu", self.player),"G:\projets\OkamiAP\worlds\okamihd\docs\OkamiHD.puml")

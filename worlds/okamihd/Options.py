@@ -269,23 +269,39 @@ class FillerFoodRate(Range):
     display_name = "Rate of food items in filler pool"
 
 
-# class ExcludeLocationGroups()
-#   """
-#       Exclude some location group from randomization.
-#       Available groups:
-#       # Per Arc
-#       - locations_arc_1 => Excluding this will make randomization fail
-#       # Per Area
-#       - locations_nagi => Cave of Nagi
-#       - locations_kamiki => Kamiki Village
-#       - locations_hana => Hana Valley
-#       - locations_tsuta => Tsuta Ruins
-#       - locations_dungeons => All dungeon locations (Tusta Ruins, Gale Shrine, Moon Cave, Sunken Ship, Emperor's quarters and body, Inside the water dragon, Oni Island, Yoshpet, Wawku Shrine)
-#       # Per location type
-#
-#
-#
-#
+all_location_groups = {
+    "locations_arc1",
+    "locations_nagi",
+    "locations_type_normal_chest",
+    "locations_type_constellation",
+    "locations_kamiki",
+    "locations_type_buried_chest",
+    "locations_type_underwater_chest_shallow",
+    "locations_type_underwater_chest",
+    "locations_hana",
+    "locations_dungeons",
+    "locations_tsuta",
+    "locations_type_treasure_bud",
+}
+
+
+class ExcludeLocationGroups(OptionSet):
+    """
+        Exclude some location group from randomization.
+        Available groups:
+        Per Arc
+        - locations_arc_1 => Excluding this will make randomization fail
+        Per Area
+        - locations_nagi => Cave of Nagi
+        - locations_kamiki => Kamiki Village
+        - locations_hana => Hana Valley
+        - locations_tsuta => Tsuta Ruins
+        - locations_dungeons => All dungeon locations (Tusta Ruins, Gale Shrine, Moon Cave, Sunken Ship, Emperor's quarters and body, Inside the water dragon, Oni Island, Yoshpet, Wawku Shrine)
+        Per location type
+    """
+    valid_keys = frozenset(all_location_groups)
+    valid_keys_casefold = True
+
 
 #
 # class PraiseSanity(Choice):
@@ -327,6 +343,7 @@ class OkamiOptions(PerGameCommonOptions):
     FillerExpensiveTreasuresRate: FillerExpensiveTreasuresRate
     FillerFishesRate: FillerFishesRate
     FillerFoodRate: FillerFoodRate
+    ExcludeLocationGroups: ExcludeLocationGroups
 
 
 #    PraiseSanity:PraiseSanity
@@ -360,7 +377,8 @@ okami_option_groups: Dict[str, List[Any]] = {
     ],
     "Advanced Options": [
         AlternativeMistSlowdown,
-        DebugMode
+        DebugMode,
+        ExcludeLocationGroups
     ],
     "Junk Pool": [
         FillerBattleItemsRate,
@@ -399,6 +417,7 @@ slot_data_options = {
     "FillerMediumTreasuresRate",
     "FillerExpensiveTreasuresRate",
     "FillerFishesRate",
-    "FillerFoodRate"
+    "FillerFoodRate",
+    "ExcludeLocationGroups"
     #    "PraiseSanity"
 }

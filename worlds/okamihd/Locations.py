@@ -1,3 +1,5 @@
+import logging
+
 from BaseClasses import Region, Location, ItemClassification, LocationProgressType
 from rule_builder.rules import Rule, HasAny, Has, HasAll, And, Or
 from .Enums.BrushTechniques import BrushTechniques
@@ -46,11 +48,28 @@ def get_location_name_groups() -> dict:
     return group_dict
 
 
+def location_is_excluded(loc:LocData,world: "OkamiWorld"):
+    if loc.location_groups is None:
+        logging.info("False")
+        return False
+    for g in loc.location_groups:
+        if g in world.options.ExcludeLocationGroups.value:
+            logging.info("True")
+            return True
+    logging.info("False")
+    return False
+
+
 def create_region_locations(reg: Region, world: "OkamiWorld"):
+    logging.info("Option value:"+ str(world.options.ExcludeLocationGroups.value))
     if reg.name in okami_locations:
         for (location_name, location_data) in okami_locations[reg.name].items():
             # if location_data.praise_sanity  <= world.options.PraiseSanity:
-            create_location(location_name, location_data, reg, world)
+            logging.info(location_name)
+            if not location_is_excluded(location_data,world):
+                create_location(location_name, location_data, reg, world)
+            else:
+                logging.info("Excluding " + location_name)
 
     # Create shop locations if RandomizeShops is enabled
     if world.options.RandomizeShops and reg.name in okami_shop_locations:
