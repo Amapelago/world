@@ -77,7 +77,20 @@ class OkamiWorld(World):
         set_completion_rules(self)
 
     def generate_early(self) -> None:
-        logging.warning("/!\\ The Okami HD Archipelago is still in development; We advise not using it in syncs. Expect bugs and softlocks. Goal won't be triggered. /!\\")
+        logging.warning(
+            "/!\\ The Okami HD Archipelago is still in development; We advise not using it in syncs. Expect bugs and softlocks. Goal won't be triggered. /!\\")
+        # If we generate for more than one world, ask the filler to place some items early to not lock okami behind pre-kamki for too long.
+        # Needs to be tested in real conditions
+        if len(self.multiworld.worlds.keys()) > 1:
+            self.multiworld.early_items[self.player][BrushTechniques.POWER_SLASH.value] = 1
+            # Set a random early technique between those 2.
+            rd_techs=[
+                BrushTechniques.SUNRISE.value,
+                BrushTechniques.MIST_WARP.value
+            ]
+            self.random.shuffle(rd_techs)
+            self.multiworld.early_items[self.player][rd_techs[0]] = 1
+        logging.info(str(self.multiworld.early_items))
 
     def create_item(self, name: str) -> Item:
         return create_standard_item(self, name)
@@ -151,21 +164,20 @@ class OkamiWorld(World):
 
     def create_itempool(self) -> List[Item]:
 
-        self.print_debug('item_groups',str(self.item_name_groups))
+        self.print_debug('item_groups', str(self.item_name_groups))
 
         itempool: List[Item] = []
         precollected_items: List[str] = self.static_precollected_item_names.copy()
-
 
         if not self.options.ProgressiveWeapons:
             # Create normal weapons
             for divine_instrument_name in DivineInstruments:
                 if divine_instrument_name != DivineInstruments.DIVINE_RETRIBUTION:
-                    itempool += [create_standard_item(self,divine_instrument_name)]
+                    itempool += [create_standard_item(self, divine_instrument_name)]
 
         else:
             # Create progressive weapons
-            for (progressive_weapon_name,_) in progressive_weapons.items():
+            for (progressive_weapon_name, _) in progressive_weapons.items():
                 # Only Randomize 4 Progressive Mirrors since we start with Divine Retribution
                 if progressive_weapon_name == 'Progressive Mirror':
                     count = 4
@@ -173,7 +185,7 @@ class OkamiWorld(World):
                     count = 5
                 for i in range(count):
                     itempool += [
-                        create_standard_item(self,progressive_weapon_name)
+                        create_standard_item(self, progressive_weapon_name)
                     ]
 
         match self.options.KarmicTransformers:
@@ -185,7 +197,7 @@ class OkamiWorld(World):
                     if k_name == "Karmic Returner":
                         precollected_items.append(k_name)
                     else:
-                        itempool += [create_standard_item(self,k_name)]
+                        itempool += [create_standard_item(self, k_name)]
 
         # Event Items Creation
         for name in RegionNames:
@@ -219,7 +231,7 @@ class OkamiWorld(World):
         itempool += create_junk_items(self, junk_fill_count)
 
         for pi in precollected_items:
-            precollected_item = create_standard_item(self,pi)
+            precollected_item = create_standard_item(self, pi)
             self.push_precollected(precollected_item)
         return itempool
 
@@ -246,8 +258,3 @@ class OkamiWorld(World):
     def print_debug(self, channel: str, s: str):
         if channel in self.options.DebugMode.value:
             logging.info("[DEBUG] [" + channel.upper() + "] " + s)
-
-
-
-
-
