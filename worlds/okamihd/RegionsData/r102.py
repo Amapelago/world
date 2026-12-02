@@ -60,7 +60,7 @@ events = {
                                                                                                  "Kamiki Village - Wake up Susano"],
                                                                           id=0x207,
                                                                           precollected=lambda o: o.OpenGameStart),
-        "Kamiki Village - Bloom every Tree": EventData(required_brush_techniques=[BrushTechniques.GREENSPROUT_BLOOM]),
+        "Kamiki Village - Bloom every Tree": EventData(required_brush_techniques=[BrushTechniques.GREENSPROUT_BLOOM],required_items_events=["Shinshu Field - Restore Guardian Sapling"]),
         "Kamiki Village - Restore Sakuya's Tree": EventData(required_items_events=["Kamiki Village - Bloom every Tree"],
                                                             required_brush_techniques=[
                                                                 BrushTechniques.GREENSPROUT_BLOOM]),
