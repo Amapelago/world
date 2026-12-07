@@ -29,6 +29,7 @@ def get_location_names():
             location_names[location_name] = location_data.id
     return location_names
 
+
 def get_location_name_groups() -> dict:
     group_dict = {}
     for region_name, region_data in okami_locations.items():
@@ -36,7 +37,7 @@ def get_location_name_groups() -> dict:
             if location_data.location_groups is not None:
                 groups = location_data.location_groups
                 # Add locations into a group for their type
-                groups.append("locations_type_"+str(location_data.type).split(".",1)[1].lower())
+                groups.append("locations_type_" + str(location_data.type).split(".", 1)[1].lower())
                 for group_name in groups:
                     if group_name in group_dict.keys():
                         entry = group_dict.get(group_name)
@@ -48,25 +49,21 @@ def get_location_name_groups() -> dict:
     return group_dict
 
 
-def location_is_excluded(loc:LocData,world: "OkamiWorld"):
+def location_is_excluded(loc: EventData | LocData, world: "OkamiWorld"):
     if loc.location_groups is None:
-        logging.info("False")
         return False
     for g in loc.location_groups:
         if g in world.options.ExcludeLocationGroups.value:
-            logging.info("True")
             return True
-    logging.info("False")
     return False
 
 
 def create_region_locations(reg: Region, world: "OkamiWorld"):
-    logging.info("Option value:"+ str(world.options.ExcludeLocationGroups.value))
     if reg.name in okami_locations:
         for (location_name, location_data) in okami_locations[reg.name].items():
             # if location_data.praise_sanity  <= world.options.PraiseSanity:
             logging.info(location_name)
-            if not location_is_excluded(location_data,world):
+            if not location_is_excluded(location_data, world):
                 create_location(location_name, location_data, reg, world)
             else:
                 logging.info("Excluding " + location_name)
@@ -84,8 +81,8 @@ def create_region_locations(reg: Region, world: "OkamiWorld"):
 def create_location(location_name: str, location_data: EventData | LocData, reg: Region, world: "OkamiWorld"):
     location = OkamiLocation(world.player, location_name, location_data.id, reg)
     # Set location
-    progress_type = resolve_option_callable(location_data.progress_type, world)
-    location.progress_type = progress_type
+    location.progress_type = resolve_option_callable(location_data.progress_type, world) if not location_is_excluded(
+        location_data, world) else LocationProgressType.EXCLUDED
     apply_event_or_location_rules(location, location_name, location_data, world)
     reg.locations.append(location)
     return location
@@ -116,7 +113,7 @@ def create_event(location_name: str, item_name: str, code: int | None, region: R
     event.show_in_spoiler = False
     apply_event_or_location_rules(event, location_name, data, world)
     region.locations.append(event)
-    event.place_locked_item(create_item(item_name,code ,ItemClassification.progression, world))
+    event.place_locked_item(create_item(item_name, code, ItemClassification.progression, world))
     return event
 
 
@@ -181,9 +178,10 @@ def apply_event_or_location_rules(loc: Location, name: str, data: LocData | Even
         case LocationType.TREASURE_BUD:
             required_techinques += [BrushTechniques.GREENSPROUT_BLOOM]
         case LocationType.BURIED_UNDER_LEAF_PILE:
-            rules.append(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND,BrushTechniques.INFERNO,BrushTechniques.FIREBURST))
+            rules.append(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND, BrushTechniques.INFERNO,
+                                BrushTechniques.FIREBURST))
         case LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE:
-            rules.append(Or(HasAny(BrushTechniques.GALESTORM,BrushTechniques.WHIRLWIND),has_portable_fire_source))
+            rules.append(Or(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND), has_portable_fire_source))
         case LocationType.BURIED_CHEST:
             if world.options.NightTimeChecksRequireCrescent:
                 required_techinques += [BrushTechniques.CRESCENT]
