@@ -13,8 +13,8 @@ events = {
 }
 locations = {
     RegionNames.TAKA_PASS_CAVE: {
-        "Taka Pass - Chest in treasure cave 1": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 1)),
-        "Taka Pass - Chest in treasure cave 2": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 0)),
-        "Taka Pass - Chest in treasure cave 3": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 2)),
+        "Taka Pass - Chest in treasure cave 1": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 1),location_groups=["locations_arc1","locations_taka"]),
+        "Taka Pass - Chest in treasure cave 2": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 0),location_groups=["locations_arc1","locations_taka"]),
+        "Taka Pass - Chest in treasure cave 3": LocData(container_check_id(MapIds.TAKA_PASS_CAVE, 2),location_groups=["locations_arc1","locations_taka"]),
     }
 }

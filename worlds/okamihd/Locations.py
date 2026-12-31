@@ -45,7 +45,19 @@ def get_location_name_groups() -> dict:
                         group_dict.update({group_name: entry})
                     else:
                         group_dict[group_name] = [location_name]
-
+    for region_key, region_shop_locations in okami_shop_locations.items():
+        for location_name, location_data in region_shop_locations.items():
+            if location_data.location_groups is not None:
+                groups = location_data.location_groups
+                # Add locations into a group for their type
+                groups.append("locations_type_" + str(location_data.type).split(".", 1)[1].lower())
+                for group_name in groups:
+                    if group_name in group_dict.keys():
+                        entry = group_dict.get(group_name)
+                        entry.append(location_name)
+                        group_dict.update({group_name: entry})
+                    else:
+                        group_dict[group_name] = [location_name]
     return group_dict
 
 

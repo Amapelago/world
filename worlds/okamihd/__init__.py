@@ -58,6 +58,13 @@ class OkamiWorld(World):
     def __init__(self, multiworld: "MultiWorld", player: int):
         super().__init__(multiworld, player)
 
+    def resolve_options(self):
+
+        if "locations_type_shop" in self.options.ExcludeLocationGroups:
+            logging.warning("[WARN][OkamiHD] Shops randomization has been disabled since shop type locations are excluded.")
+            self.options.RandomizeShops.value = False
+
+
     def create_regions(self):
         # noinspection PyClassVar
 
