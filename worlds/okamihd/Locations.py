@@ -73,12 +73,7 @@ def location_is_excluded(loc: EventData | LocData, world: "OkamiWorld"):
 def create_region_locations(reg: Region, world: "OkamiWorld"):
     if reg.name in okami_locations:
         for (location_name, location_data) in okami_locations[reg.name].items():
-            # if location_data.praise_sanity  <= world.options.PraiseSanity:
-            logging.info(location_name)
-            if not location_is_excluded(location_data, world):
-                create_location(location_name, location_data, reg, world)
-            else:
-                logging.info("Excluding " + location_name)
+            create_location(location_name, location_data, reg, world)
 
     # Create shop locations if RandomizeShops is enabled
     if world.options.RandomizeShops and reg.name in okami_shop_locations:
@@ -92,9 +87,13 @@ def create_region_locations(reg: Region, world: "OkamiWorld"):
 
 def create_location(location_name: str, location_data: EventData | LocData, reg: Region, world: "OkamiWorld"):
     location = OkamiLocation(world.player, location_name, location_data.id, reg)
+    # Compute if location is excluded only once here.
+    excluded = location_is_excluded(location_data, world)
+    if excluded:
+        logging.info("Excluding " + location_name)
     # Set location
-    location.progress_type = resolve_option_callable(location_data.progress_type, world) if not location_is_excluded(
-        location_data, world) else LocationProgressType.EXCLUDED
+    location.progress_type = resolve_option_callable(location_data.progress_type,
+                                                     world) if not excluded else LocationProgressType.EXCLUDED
     apply_event_or_location_rules(location, location_name, location_data, world)
     reg.locations.append(location)
     return location

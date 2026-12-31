@@ -282,6 +282,26 @@ all_location_groups = {
     "locations_dungeons",
     "locations_tsuta",
     "locations_type_treasure_bud",
+    "locations_city_checkpoint",
+    "locations_type_burning_chest",
+    "locations_gale_shrine",
+    "locations_type_burning_chest_no_water",
+    "locations_kusa",
+    "locations_type_daruma",
+    "locations_sasa",
+    "locations_agata",
+    "locations_calcified_cavern",
+    "locations_type_freestanding_item",
+    "locations_type_frozen_chest",
+    "locations_moon_cave",
+    "locations_type_frozen_chest_special_source",
+    "locations_taka",
+    "locations_heavens",
+    "locations_shinshu",
+    "locations_type_buried_under_leaf_pile_no_fire_source",
+    "locations_type_buried_under_leaf_pile",
+    "locations_type_stone_buried_chest",
+    "locations_type_shop"
 }
 
 

@@ -58,25 +58,34 @@ class OkamiWorld(World):
     def __init__(self, multiworld: "MultiWorld", player: int):
         super().__init__(multiworld, player)
 
+    # handle options compatibilites here
     def resolve_options(self):
 
-        if "locations_type_shop" in self.options.ExcludeLocationGroups:
-            logging.warning("[WARN][OkamiHD] Shops randomization has been disabled since shop type locations are excluded.")
+        early_location_groups = [
+            "locations_arc1",
+        ]
+        # Disable shops rando when excluding all shops
+        if ("locations_type_shop") in self.options.ExcludeLocationGroups.value:
             self.options.RandomizeShops.value = False
+            logging.warning("[OkamiHD] Shop randomization has been disabled since shop type locations are excluded.")
 
+        if set(early_location_groups) & set(self.options.ExcludeLocationGroups.value):
+            logging.warning(
+                "[OkamiHD] Your current options exclude some early game checks; Randomization a high chance to fail.")
+
+        self.prepare_local_items()
 
     def create_regions(self):
         # noinspection PyClassVar
-
+        self.resolve_options()
         create_regions(self)
         # DEBUG
-        self.print_debug("location_groups", "All location groups:"  +str(self.location_name_groups.keys()) )
-        self.print_debug("location_groups",str(self.location_name_groups))
+        self.print_debug("location_groups", "All location groups:" + str(self.location_name_groups.keys()))
+        self.print_debug("location_groups", str(self.location_name_groups))
 
         # visualize_regions(self.multiworld.get_region("Menu", self.player),"G:\projets\OkamiAP\worlds\okamihd\docs\OkamiHD.puml")
 
     def create_items(self):
-        self.prepare_local_items()
         self.multiworld.itempool += self.create_itempool()
 
     def prepare_local_items(self):
@@ -95,13 +104,12 @@ class OkamiWorld(World):
         if len(self.multiworld.worlds.keys()) > 1:
             self.multiworld.early_items[self.player][BrushTechniques.POWER_SLASH.value] = 1
             # Set a random early technique between those 2.
-            rd_techs=[
+            rd_techs = [
                 BrushTechniques.SUNRISE.value,
                 BrushTechniques.MIST_WARP.value
             ]
             self.random.shuffle(rd_techs)
             self.multiworld.early_items[self.player][rd_techs[0]] = 1
-        logging.info(str(self.multiworld.early_items))
 
     def create_item(self, name: str) -> Item:
         return create_standard_item(self, name)
@@ -145,14 +153,15 @@ class OkamiWorld(World):
                 try:
                     fill_step_name = (local_item_data.prefill_name if local_item_data.prefill_name is not None else
                                       local_item_data.items[0]) + " for " + self.player_name + " (Try " + str(
-                        a + 1) + ')'
-                    print("Prefilling " + fill_step_name)
+                        a + 1) + (" - Allowing excluded locations since we've failed once" if a > 0 else "") + ")"
+                    logging.info("Prefilling " + fill_step_name)
                     locations = valid_locations.copy()
                     item_pool = local_item_pool.copy()
                     # Important - Archipelago will try to place on every location in the list by order, so we shuffle it to not always get the same result.
                     self.multiworld.random.shuffle(locations)
+                    # Allow locations that have been excluded by the ExcludedLocationGroups options from the second try, to ensure generation succeeds.
                     fill_restrictive(self.multiworld, state, locations, item_pool, single_player_placement=True,
-                                     name=fill_step_name)
+                                     name=fill_step_name, allow_excluded=True if a > 0 else False)
                 except FillError:
                     continue
                 break
@@ -253,7 +262,12 @@ class OkamiWorld(World):
             # Check we don't try to place this on a region that doesn't exist.
             if r in okami_locations.keys():
                 for loc_name, loc_data in okami_locations[r].items():
-                    # Check this isn't a location we've excluded or that we have already prefilled
+                    # Check this isn't a location that is excluded by normal options or that we have already prefilled
+                    # This doens't take into account the ExcludedLocationGroups Option and is intended. We want to still
+                    # consider them as possible location, so we can use them if there aren't any non-excluded locations
+                    # for this local item(s).
+                    # Checks removed by other options HAVE to be removed from that list, as they would be locations that
+                    # are treated as events or don't exist with those settings.
                     if loc_name not in local_item_data.exclude_locations and resolve_option_callable(
                             loc_data.progress_type, self) != LocationProgressType.EXCLUDED:
                         # If this is a biteable item, exclude places that place it directly in your inventory
