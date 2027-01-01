@@ -18,6 +18,6 @@ events = {
 }
 locations = {
     RegionNames.FAWNS_HOUSE: {
-        "Agata Forest - Stray Bead in Madame Fawn's": LocData(container_check_id(MapIds.AGATA_FOREST_MME_FAWN, 0))
+        "Agata Forest - Stray Bead in Madame Fawn's": LocData(container_check_id(MapIds.AGATA_FOREST_MME_FAWN, 0),location_groups=["locations_arc1","locations_agata"])
     }
 }

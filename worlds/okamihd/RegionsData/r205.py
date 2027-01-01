@@ -112,34 +112,34 @@ events = {
 }
 locations = {
     RegionNames.SUNKEN_SHIP_SW_LOW: {
-        "Sunken Ship - Chest in Southwest room 1": LocData(container_check_id(MapIds.SUNKEN_SHIP, 1)),
-        "Sunken Ship - Chest in Southwest room 2": LocData(container_check_id(MapIds.SUNKEN_SHIP, 0)),
-        "Sunken Ship - Chest in Southwest room 3": LocData(container_check_id(MapIds.SUNKEN_SHIP, 2)),
+        "Sunken Ship - Chest in Southwest room 1": LocData(container_check_id(MapIds.SUNKEN_SHIP, 1),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
+        "Sunken Ship - Chest in Southwest room 2": LocData(container_check_id(MapIds.SUNKEN_SHIP, 0),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
+        "Sunken Ship - Chest in Southwest room 3": LocData(container_check_id(MapIds.SUNKEN_SHIP, 2),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
     },
     RegionNames.SUNKEN_SHIP_SE_CHESTS: {
         # Check if these are accessible in low water with holy eagle
         "Sunken Ship - Lower Chest in Southeast room behind canon walls": LocData(
             container_check_id(MapIds.SUNKEN_SHIP, 12),
-            required_items_events=["Sunken Ship - use Cannon in southeast room"]),
+            required_items_events=["Sunken Ship - use Cannon in southeast room"],location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
         "Sunken Ship - Higher Chest in Southeast room behind canon walls": LocData(
             container_check_id(MapIds.SUNKEN_SHIP, 4),
-            required_items_events=["Sunken Ship - use Cannon in southeast room"]),
+            required_items_events=["Sunken Ship - use Cannon in southeast room"],location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
     },
     RegionNames.SUNKEN_SHIP_E_HALLWAY_HIGH: {
-        "Sunken Ship - Southern chest in eastern hallway": LocData(container_check_id(MapIds.SUNKEN_SHIP, 5)),
-        "Sunken Ship - Northern chest in eastern hallway": LocData(container_check_id(MapIds.SUNKEN_SHIP, 6))
+        "Sunken Ship - Southern chest in eastern hallway": LocData(container_check_id(MapIds.SUNKEN_SHIP, 5),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
+        "Sunken Ship - Northern chest in eastern hallway": LocData(container_check_id(MapIds.SUNKEN_SHIP, 6),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"])
     },
     RegionNames.SUNKEN_SHIP_HANDS_HIGH: {
-        "Sunken Ship - Chest on ledge in hands room": LocData(container_check_id(MapIds.SUNKEN_SHIP, 11))
+        "Sunken Ship - Chest on ledge in hands room": LocData(container_check_id(MapIds.SUNKEN_SHIP, 11),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"])
     },
     RegionNames.SUNKEN_SHIP_TREASURE: {
-        "Sunken Ship - Chest in treasure room 1": LocData(container_check_id(MapIds.SUNKEN_SHIP, 9)),
+        "Sunken Ship - Chest in treasure room 1": LocData(container_check_id(MapIds.SUNKEN_SHIP, 9),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
         # Vanilla Lucky mallet,triggers a cutscene
-        "Sunken Ship - Chest in treasure room 2": LocData(container_check_id(MapIds.SUNKEN_SHIP, 7)),
-        "Sunken Ship - Chest in treasure room 3": LocData(container_check_id(MapIds.SUNKEN_SHIP, 8))
+        "Sunken Ship - Chest in treasure room 2": LocData(container_check_id(MapIds.SUNKEN_SHIP, 7),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"]),
+        "Sunken Ship - Chest in treasure room 3": LocData(container_check_id(MapIds.SUNKEN_SHIP, 8),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"])
     },
     RegionNames.SUNKEN_SHIP_S_LEDGE: {
-        "Sunken Ship - Chest in southern central ledge": LocData(container_check_id(MapIds.SUNKEN_SHIP, 10))
+        "Sunken Ship - Chest in southern central ledge": LocData(container_check_id(MapIds.SUNKEN_SHIP, 10),location_groups=["locations_arc2","locations_dungeons","locations_sunken_ship"])
     }
 
 }

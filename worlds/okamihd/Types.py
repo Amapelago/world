@@ -45,6 +45,8 @@ class LocData(NamedTuple):
         [OkamiOptions], LocationProgressType] = LocationProgressType.DEFAULT
     # This rule is applied with all other access rules
     special_rule: Rule | None = None
+    # groups this location is part of
+    location_groups: List[str] | None = None
 
 
 class EventData(NamedTuple):
@@ -63,6 +65,8 @@ class EventData(NamedTuple):
         [OkamiOptions], LocationProgressType] = LocationProgressType.DEFAULT
     # This rule is added with all other access rules
     special_rule: Rule | None = None
+    # groups this location is part of, when it's actually a location due to settings.
+    location_groups: List[str] | None = None
 
 
 class ExitData(NamedTuple):

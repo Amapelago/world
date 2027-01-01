@@ -25,7 +25,8 @@ exits = {
     RegionNames.CITY_CHECKPOINT_RYOSHIMA: [
         ExitData(RegionNames.CITY_CHECKPOINT_RIVER, loading_screen=False, one_way=True),
         ExitData(RegionNames.CURSED_RYOSHIMA_COAST),
-        ExitData(RegionNames.RYOSHIMA_COAST, required_items_events=["Ryoshima Coast - Bloom the Guardian Sapling"],one_way=True),
+        ExitData(RegionNames.RYOSHIMA_COAST, required_items_events=["Ryoshima Coast - Bloom the Guardian Sapling"],
+                 one_way=True),
     ]
 
 }
@@ -45,9 +46,12 @@ locations = {
 
     RegionNames.CITY_CHECKPOINT_TAKA: {
         "City Checkpoint - Buried chest behind merchant": LocData(container_check_id(MapIds.CITY_CHECKPOINT, 6),
-                                                                  type=LocationType.BURIED_CHEST),
+                                                                  type=LocationType.BURIED_CHEST,
+                                                                  location_groups=["locations_arc1",
+                                                                                   "locations_city_checkpoint"]),
 
-        "City Checkpoint - Chest under ramp": LocData(container_check_id(MapIds.CITY_CHECKPOINT, 7)),
+        "City Checkpoint - Chest under ramp": LocData(container_check_id(MapIds.CITY_CHECKPOINT, 7),
+                                                      location_groups=["locations_arc1", "locations_city_checkpoint"]),
 
     },
 
@@ -55,43 +59,45 @@ locations = {
         "City Checkpoint - Chest inside torches circle": LocData(container_check_id(MapIds.CITY_CHECKPOINT, 1),
                                                                  required_brush_techniques=[
                                                                      BrushTechniques.GREENSPROUT_VINE],
-                                                                 required_items_events=["Golden Ink Pot"]),
+                                                                 required_items_events=["Golden Ink Pot"],
+                                                                 location_groups=["locations_arc1",
+                                                                                  "locations_city_checkpoint"]),
         "City Checkpoint - Chest on top of rock": LocData(container_check_id(MapIds.CITY_CHECKPOINT, 2),
                                                           required_brush_techniques=[
-                                                              BrushTechniques.GREENSPROUT_VINE]),
+                                                              BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_city_checkpoint"]),
     },
     RegionNames.CITY_CHECKPOINT_RYOSHIMA: {
         "City Checkpoint - Buried Chest on Ryoshima side after cursed patches": LocData(
             container_check_id(MapIds.CITY_CHECKPOINT, 13), type=LocationType.BURIED_CHEST,
-            required_items_events=["City Checkpoint - Restore Cursed Patches on Ryoshima side"]),
+            required_items_events=["City Checkpoint - Restore Cursed Patches on Ryoshima side"],location_groups=["locations_arc1","locations_city_checkpoint"]),
     },
     RegionNames.CITY_CHECKPOINT_RIVER: {
         "City Checkpoint - Southernmost buried chest on river's edge ": LocData(
-            container_check_id(MapIds.CITY_CHECKPOINT, 8), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.CITY_CHECKPOINT, 8), type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_city_checkpoint"]),
         "City Checkpoint - Buried chest on river's edge South near waterfall ": LocData(
-            container_check_id(MapIds.CITY_CHECKPOINT, 9), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.CITY_CHECKPOINT, 9), type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_city_checkpoint"]),
         "City Checkpoint - Burning chest on river's edge South near waterfall ": LocData(
-            container_check_id(MapIds.CITY_CHECKPOINT, 12), type=LocationType.BURNING_CHEST),
+            container_check_id(MapIds.CITY_CHECKPOINT, 12), type=LocationType.BURNING_CHEST,location_groups=["locations_arc1","locations_city_checkpoint"]),
         # Special Rule for the river access - You need Water Tablet
         "City Checkpoint - Buried Chest on River Northern Island": LocData(
-            container_check_id(MapIds.CITY_CHECKPOINT, 16), special_rule=Has("Water Tablet"))
+            container_check_id(MapIds.CITY_CHECKPOINT, 16), special_rule=Has("Water Tablet"),location_groups=["locations_arc1","locations_city_checkpoint"])
     }
 }
 
 shop_locations = {
     RegionNames.CITY_CHECKPOINT_TAKA: {
-        "City Checkpoint - Shop Slot 1": LocData(shop_check_id(2, 0), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 2": LocData(shop_check_id(2, 1), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 3": LocData(shop_check_id(2, 2), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 4": LocData(shop_check_id(2, 3), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 5": LocData(shop_check_id(2, 4), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 6": LocData(shop_check_id(2, 5), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 7": LocData(shop_check_id(2, 6), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 8": LocData(shop_check_id(2, 7), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 9": LocData(shop_check_id(2, 8), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 10": LocData(shop_check_id(2, 9), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 11": LocData(shop_check_id(2, 10), type=LocationType.SHOP),
-        "City Checkpoint - Shop Slot 12": LocData(shop_check_id(2, 11), type=LocationType.SHOP),
+        "City Checkpoint - Shop Slot 1": LocData(shop_check_id(2, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 2": LocData(shop_check_id(2, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 3": LocData(shop_check_id(2, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 4": LocData(shop_check_id(2, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 5": LocData(shop_check_id(2, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 6": LocData(shop_check_id(2, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 7": LocData(shop_check_id(2, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 8": LocData(shop_check_id(2, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 9": LocData(shop_check_id(2, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 10": LocData(shop_check_id(2, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 11": LocData(shop_check_id(2, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
+        "City Checkpoint - Shop Slot 12": LocData(shop_check_id(2, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_city_checkpoint"]),
     }
 }
 

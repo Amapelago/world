@@ -32,8 +32,8 @@ events = {
 locations = {
     RegionNames.NORTHERN_RYOSHIMA_COAST_BANDIT_SPIDER_CAVE: {
         "Northern Ryoshima Coast - Chest after Bandit Spider": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA_BANDIT_SPIDER, 0),required_items_events=["Northern Ryoshima Coast - Defeat Bandit Spider in cave"]),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA_BANDIT_SPIDER, 0),required_items_events=["Northern Ryoshima Coast - Defeat Bandit Spider in cave"],location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Chest after 10 devil gates": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA_BANDIT_SPIDER, 1),required_items_events=[ "Northern Ryoshima Coast - Clear 10 Devil Gates in cave"])
+            container_check_id(MapIds.NORTHERN_RYOSHIMA_BANDIT_SPIDER, 1),required_items_events=[ "Northern Ryoshima Coast - Clear 10 Devil Gates in cave"],location_groups=["locations_arc2","locations_northern_ryoshima"])
     }
 }

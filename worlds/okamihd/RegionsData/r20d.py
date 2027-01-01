@@ -41,18 +41,18 @@ locations = {
     RegionNames.ONI_ISLAND_ENTRANCE_SEA_OF_FIRE: {
         "Oni Island - East Vine Island chest on sea of fire": LocData(container_check_id(MapIds.ONI_ISLAND_EXT, 0),
                                                                       required_brush_techniques=[
-                                                                          BrushTechniques.GREENSPROUT_VINE],required_items_events=["Fire Tablet"]),
+                                                                          BrushTechniques.GREENSPROUT_VINE],required_items_events=["Fire Tablet"],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - West Vine Island chest on sea of fire": LocData(container_check_id(MapIds.ONI_ISLAND_EXT, 1),
                                                                       required_brush_techniques=[
-                                                                          BrushTechniques.GREENSPROUT_VINE],required_items_events=["Fire Tablet"]),
+                                                                          BrushTechniques.GREENSPROUT_VINE],required_items_events=["Fire Tablet"],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     },
     RegionNames.ONI_ISLAND_ENTRANCE_UPPER: {
         "Oni Island - West chest on sea upper center": LocData(container_check_id(MapIds.ONI_ISLAND_EXT, 2),
                                                                required_brush_techniques=[
-                                                                   BrushTechniques.GREENSPROUT_VINE]),
+                                                                   BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - East chest on sea upper center": LocData(container_check_id(MapIds.ONI_ISLAND_EXT, 3),
                                                                required_brush_techniques=[
-                                                                   BrushTechniques.GREENSPROUT_VINE])
+                                                                   BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     }
 }
 

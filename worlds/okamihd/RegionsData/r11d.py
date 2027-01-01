@@ -13,8 +13,8 @@ events = {
 }
 locations = {
     RegionNames.NORTHERN_RYOSHIMA_COAST_TREASURE_CAVE: {
-        "Northern Ryoshima Coast - Chest in treasure cave 1": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 1)),
-        "Northern Ryoshima Coast - Chest in treasure cave 2": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 0)),
-        "Northern Ryoshima Coast - Chest in treasure cave 3": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 2)),
+        "Northern Ryoshima Coast - Chest in treasure cave 1": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 1),location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Chest in treasure cave 2": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 0),location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Chest in treasure cave 3": LocData(container_check_id(MapIds.NORTHERN_RYOSHIMA_TREASURE, 2),location_groups=["locations_arc2","locations_northern_ryoshima"]),
     }
 }

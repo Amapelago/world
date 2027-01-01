@@ -24,12 +24,12 @@ events = {
 locations = {
     RegionNames.CALCIFIED_CAVERN: {
         "Calcified Cavern - Freestanding item": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 0),
-                                                        type=LocationType.FREESTANDING_ITEM,progress_type=LocationProgressType.EXCLUDED),
+                                                        type=LocationType.FREESTANDING_ITEM,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_dungeons","locations_calcified_cavern"]),
 
-        "Calcified Cavern - Chest after devil gate": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 1), required_items_events=["Calcified Cavern - Defeat devil gate"]),
-        "Calcified Cavern - Left Side chest": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 2)),
+        "Calcified Cavern - Chest after devil gate": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 1), required_items_events=["Calcified Cavern - Defeat devil gate"],location_groups=["locations_arc1","locations_dungeons","locations_calcified_cavern"]),
+        "Calcified Cavern - Left Side chest": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 2),location_groups=["locations_arc1","locations_dungeons","locations_calcified_cavern"]),
         "Calcified Cavern - Frozen Chest": LocData(container_check_id(MapIds.CALCIFIED_CAVERN, 3),
                                                    type=LocationType.FROZEN_CHEST,
-                                                   required_items_events=[BrushTechniques.WATERSPOUT])
+                                                   required_items_events=[BrushTechniques.WATERSPOUT],location_groups=["locations_arc1","locations_dungeons","locations_calcified_cavern"])
     }
 }

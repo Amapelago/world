@@ -40,37 +40,37 @@ events = {
 }
 locations = {
     RegionNames.INSIDE_THE_DRAGON: {
-        "Inside the dragon - Clam on pillar near entrance": LocData(container_check_id(MapIds.INSIDE_THE_DRAGON, 3)),
+        "Inside the dragon - Clam on pillar near entrance": LocData(container_check_id(MapIds.INSIDE_THE_DRAGON, 3),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Freestanding Clam near entrance 1": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 4)),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 4),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Freestanding Clam near entrance 2": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 0)),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 0),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Freestanding Clam on high east pillar near entrance": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 1)),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 1),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Clam on first pillar after tunnel": LocData(
             container_check_id(MapIds.INSIDE_THE_DRAGON, 2),
-            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle")),
+            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle"),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Clam on middle pillar after tunnel": LocData(
             container_check_id(MapIds.INSIDE_THE_DRAGON, 5),
-            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle")),
+            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle"),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Clam on last pillars after tunnel high": LocData(
             container_check_id(MapIds.INSIDE_THE_DRAGON, 7),
-            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle")),
+            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle"),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Clam on last pillars after tunnel low": LocData(
             container_check_id(MapIds.INSIDE_THE_DRAGON, 6),
-            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle")),
+            special_rule=HasAny(BrushTechniques.WATERSPOUT, "Holy Eagle"),location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
 
         "Inside the dragon - Buried Clam near entrance west of river": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 9), type=LocationType.STONE_BURIED_CHEST),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 9), type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Buried Clam before small bridge": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 10), type=LocationType.STONE_BURIED_CHEST),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 10), type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
     },
     RegionNames.INSIDE_THE_DRAGON_DEEP: {
         "Inside the dragon - Chest in hidden waterspout area near origin mirror": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 8), required_brush_techniques=[BrushTechniques.WATERSPOUT]),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 8), required_brush_techniques=[BrushTechniques.WATERSPOUT],location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Buried Clam After crossing pillars": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 11), type=LocationType.STONE_BURIED_CHEST),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 11), type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
         "Inside the dragon - Buried Clam near origin mirror": LocData(
-            container_check_id(MapIds.INSIDE_THE_DRAGON, 12), type=LocationType.STONE_BURIED_CHEST),
+            container_check_id(MapIds.INSIDE_THE_DRAGON, 12), type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_inside_dragon"]),
     }
 }

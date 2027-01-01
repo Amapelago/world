@@ -1,3 +1,5 @@
+import logging
+
 from BaseClasses import Region, Location, ItemClassification, LocationProgressType
 from rule_builder.rules import Rule, HasAny, Has, HasAll, And, Or
 from .Enums.BrushTechniques import BrushTechniques
@@ -28,10 +30,49 @@ def get_location_names():
     return location_names
 
 
+def get_location_name_groups() -> dict:
+    group_dict = {}
+    for region_name, region_data in okami_locations.items():
+        for location_name, location_data in region_data.items():
+            if location_data.location_groups is not None:
+                groups = location_data.location_groups
+                # Add locations into a group for their type
+                groups.append("locations_type_" + str(location_data.type).split(".", 1)[1].lower())
+                for group_name in groups:
+                    if group_name in group_dict.keys():
+                        entry = group_dict.get(group_name)
+                        entry.append(location_name)
+                        group_dict.update({group_name: entry})
+                    else:
+                        group_dict[group_name] = [location_name]
+    for region_key, region_shop_locations in okami_shop_locations.items():
+        for location_name, location_data in region_shop_locations.items():
+            if location_data.location_groups is not None:
+                groups = location_data.location_groups
+                # Add locations into a group for their type
+                groups.append("locations_type_" + str(location_data.type).split(".", 1)[1].lower())
+                for group_name in groups:
+                    if group_name in group_dict.keys():
+                        entry = group_dict.get(group_name)
+                        entry.append(location_name)
+                        group_dict.update({group_name: entry})
+                    else:
+                        group_dict[group_name] = [location_name]
+    return group_dict
+
+
+def location_is_excluded(loc: EventData | LocData, world: "OkamiWorld"):
+    if loc.location_groups is None:
+        return False
+    for g in loc.location_groups:
+        if g in world.options.ExcludeLocationGroups.value:
+            return True
+    return False
+
+
 def create_region_locations(reg: Region, world: "OkamiWorld"):
     if reg.name in okami_locations:
         for (location_name, location_data) in okami_locations[reg.name].items():
-            # if location_data.praise_sanity  <= world.options.PraiseSanity:
             create_location(location_name, location_data, reg, world)
 
     # Create shop locations if RandomizeShops is enabled
@@ -46,9 +87,13 @@ def create_region_locations(reg: Region, world: "OkamiWorld"):
 
 def create_location(location_name: str, location_data: EventData | LocData, reg: Region, world: "OkamiWorld"):
     location = OkamiLocation(world.player, location_name, location_data.id, reg)
+    # Compute if location is excluded only once here.
+    excluded = location_is_excluded(location_data, world)
+    if excluded:
+        logging.info("Excluding " + location_name)
     # Set location
-    progress_type = resolve_option_callable(location_data.progress_type, world)
-    location.progress_type = progress_type
+    location.progress_type = resolve_option_callable(location_data.progress_type,
+                                                     world) if not excluded else LocationProgressType.EXCLUDED
     apply_event_or_location_rules(location, location_name, location_data, world)
     reg.locations.append(location)
     return location
@@ -79,7 +124,7 @@ def create_event(location_name: str, item_name: str, code: int | None, region: R
     event.show_in_spoiler = False
     apply_event_or_location_rules(event, location_name, data, world)
     region.locations.append(event)
-    event.place_locked_item(create_item(item_name,code ,ItemClassification.progression, world))
+    event.place_locked_item(create_item(item_name, code, ItemClassification.progression, world))
     return event
 
 
@@ -144,9 +189,10 @@ def apply_event_or_location_rules(loc: Location, name: str, data: LocData | Even
         case LocationType.TREASURE_BUD:
             required_techinques += [BrushTechniques.GREENSPROUT_BLOOM]
         case LocationType.BURIED_UNDER_LEAF_PILE:
-            rules.append(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND,BrushTechniques.INFERNO,BrushTechniques.FIREBURST))
+            rules.append(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND, BrushTechniques.INFERNO,
+                                BrushTechniques.FIREBURST))
         case LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE:
-            rules.append(Or(HasAny(BrushTechniques.GALESTORM,BrushTechniques.WHIRLWIND),has_portable_fire_source))
+            rules.append(Or(HasAny(BrushTechniques.GALESTORM, BrushTechniques.WHIRLWIND), has_portable_fire_source))
         case LocationType.BURIED_CHEST:
             if world.options.NightTimeChecksRequireCrescent:
                 required_techinques += [BrushTechniques.CRESCENT]

@@ -161,7 +161,7 @@ class AlternativeMistSlowdown(Toggle):
 class DebugMode(OptionSet):
     """Displays A LOT of information while generating. Only intended for dev use"""
     visibility = Visibility.none
-    valid_keys = ["warps", "item_groups", "filler_pool"]
+    valid_keys = ["warps", "item_groups", "filler_pool", "location_groups"]
     valid_keys_casefold = True
 
 
@@ -269,6 +269,79 @@ class FillerFoodRate(Range):
     display_name = "Rate of food items in filler pool"
 
 
+all_location_groups = {
+    "locations_arc1",
+    "locations_nagi",
+    "locations_type_normal_chest",
+    "locations_type_constellation",
+    "locations_kamiki",
+    "locations_type_buried_chest",
+    "locations_type_underwater_chest_shallow",
+    "locations_type_underwater_chest",
+    "locations_hana",
+    "locations_dungeons",
+    "locations_tsuta",
+    "locations_type_treasure_bud",
+    "locations_city_checkpoint",
+    "locations_type_burning_chest",
+    "locations_gale_shrine",
+    "locations_type_burning_chest_no_water",
+    "locations_kusa",
+    "locations_type_daruma",
+    "locations_sasa",
+    "locations_agata",
+    "locations_calcified_cavern",
+    "locations_type_freestanding_item",
+    "locations_type_frozen_chest",
+    "locations_moon_cave",
+    "locations_type_frozen_chest_special_source",
+    "locations_taka",
+    "locations_arc2",
+    "locations_northern_ryoshima",
+    "locations_dragon_palace",
+    "locations_heavens",
+    "locations_seian",
+    "locations_seian_aristocratic",
+    "locations_type_thunder_chest_special_source",
+    "locations_seian_common",
+    "locations_seian_himiko",
+    "locations_inside_dragon",
+    "locations_type_stone_buried_chest",
+    "locations_sunken_ship",
+    "locations_imperial_palace",
+    "locations_imperial_palace_big",
+    "locations_imperial_palace_small",
+    "locations_type_locked_chest",
+    "locations_oni",
+    "locations_type_thunder_chest",
+    "locations_catcall",
+    "locations_seian_commoners",
+    "locations_shinshu",
+    "locations_type_buried_under_leaf_pile_no_fire_source",
+    "locations_type_buried_under_leaf_pile",
+    "locations_ryohsima",
+    "locations_type_shop",
+}
+
+
+class ExcludeLocationGroups(OptionSet):
+    """
+        Exclude some location group from randomization.
+        Available groups:
+        Per Arc
+        - locations_arc_1 => Excluding this will make randomization fail
+        Per Area
+        - locations_nagi => Cave of Nagi
+        - locations_kamiki => Kamiki Village
+        - locations_hana => Hana Valley
+        - locations_tsuta => Tsuta Ruins
+        - locations_dungeons => All dungeon locations (Tusta Ruins, Gale Shrine, Moon Cave, Sunken Ship, Emperor's quarters and body, Inside the water dragon, Oni Island, Yoshpet, Wawku Shrine)
+        Per location type
+    """
+    valid_keys = frozenset(all_location_groups)
+    valid_keys_casefold = True
+
+
 #
 # class PraiseSanity(Choice):
 #    """Randomize Praise Rewards"""
@@ -309,6 +382,7 @@ class OkamiOptions(PerGameCommonOptions):
     FillerExpensiveTreasuresRate: FillerExpensiveTreasuresRate
     FillerFishesRate: FillerFishesRate
     FillerFoodRate: FillerFoodRate
+    ExcludeLocationGroups: ExcludeLocationGroups
 
 
 #    PraiseSanity:PraiseSanity
@@ -342,7 +416,8 @@ okami_option_groups: Dict[str, List[Any]] = {
     ],
     "Advanced Options": [
         AlternativeMistSlowdown,
-        DebugMode
+        DebugMode,
+        ExcludeLocationGroups
     ],
     "Junk Pool": [
         FillerBattleItemsRate,
@@ -381,6 +456,7 @@ slot_data_options = {
     "FillerMediumTreasuresRate",
     "FillerExpensiveTreasuresRate",
     "FillerFishesRate",
-    "FillerFoodRate"
+    "FillerFoodRate",
+    "ExcludeLocationGroups"
     #    "PraiseSanity"
 }

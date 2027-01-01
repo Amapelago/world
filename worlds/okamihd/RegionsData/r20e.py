@@ -92,24 +92,24 @@ events = {
 locations = {
     RegionNames.ONI_ISLAND_INTERIOR_4F: {
         "Oni Island - 4F Thunder chest": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 3),
-                                                 type=LocationType.THUNDER_CHEST),
+                                                 type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     },
     RegionNames.ONI_ISLAND_INTERIOR_5F: {
         # Technically a special source, but since you already nedd the key to access it...
         "Oni Island - 5F Thunder chest": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 0),
-                                                 type=LocationType.THUNDER_CHEST)
+                                                 type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_4F_KEY: {
-        "Oni Island - 4F chest in key area": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 7))
+        "Oni Island - 4F chest in key area": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 7),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_PRE_TOBI_8: {
         "Oni Island - 5F Thunder chest above stairs to 4F": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 5),
                                                                     type=LocationType.THUNDER_CHEST_SPECIAL_SOURCE,
-                                                                    special_rule=oni_island_5f_thunder_rule),
+                                                                    special_rule=oni_island_5f_thunder_rule,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 5F Thunder chest above stairs in tobi race #8": LocData(
             container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 6),
             type=LocationType.THUNDER_CHEST_SPECIAL_SOURCE,
-            special_rule=oni_island_5f_thunder_rule, required_items_events=["Oni Island - Tobi Race #8"])
+            special_rule=oni_island_5f_thunder_rule, required_items_events=["Oni Island - Tobi Race #8"],location_groups=["locations_arc2","locations_dungeons","locations_oni"])
 
     },
     RegionNames.ONI_ISLAND_INTERIOR_6F: {
@@ -120,7 +120,7 @@ locations = {
                                                                                 slowdown_rule),
                                                                required_items_events=[
                                                                    "Oni Island - 6F Climb to Cat statue",
-                                                                   "Holy Eagle"]),
+                                                                   "Holy Eagle"],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 7F Thunder chest opposite of spider": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 4),
                                                                     required_brush_techniques=[
                                                                         BrushTechniques.CATWALK, ],
@@ -128,13 +128,13 @@ locations = {
                                                                     special_rule=oni_island_5f_thunder_rule,
                                                                     required_items_events=[
                                                                         "Oni Island - 6F Climb to Cat statue",
-                                                                        "Holy Eagle"]),
+                                                                        "Holy Eagle"],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     },
     RegionNames.ONI_ISLAND_INTERIOR_POST_TOBI_9: {
         # Not set a special source since thunder key is required to access it anyway
         "Oni Island - 7F Thunder Chest above railing": LocData(container_check_id(MapIds.ONI_ISLAND_UPPER_INT, 2),
                                                                required_items_events=["Holy Eagle",
                                                                                       "Oni Island - 4F Grab Thunder Key"],
-                                                               type=LocationType.THUNDER_CHEST)
+                                                               type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     }
 }

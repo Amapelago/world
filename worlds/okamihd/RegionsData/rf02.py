@@ -41,79 +41,79 @@ events = {
 locations = {
     RegionNames.SHINSHU_FIELD: {
         "Shinshu Field - Buried chest near Guardian Sapling": LocData(container_check_id(MapIds.HEALED_SHINSHU, 7),
-                                                                      type=LocationType.BURIED_CHEST),
+                                                                      type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Freestanding chest behind Guardian Sapling": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 11)),
+            container_check_id(MapIds.HEALED_SHINSHU, 11),location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried chest near Tama's house": LocData(container_check_id(MapIds.HEALED_SHINSHU, 26),
-                                                                  type=LocationType.BURIED_CHEST),
+                                                                  type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried chest near Lake": LocData(container_check_id(MapIds.HEALED_SHINSHU, 30),
-                                                          type=LocationType.BURIED_CHEST),
+                                                          type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Chest Under Bombable ground near Agata Forest": LocData(
             container_check_id(MapIds.HEALED_SHINSHU, 36), cherry_bomb_level=1,
             required_brush_techniques=[
-                BrushTechniques.GREENSPROUT_BLOOM]),
+                BrushTechniques.GREENSPROUT_BLOOM],location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried chest near Dojo": LocData(container_check_id(MapIds.HEALED_SHINSHU, 42),
-                                                          type=LocationType.BURIED_CHEST),
+                                                          type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Chest after devil gate": LocData(container_check_id(MapIds.HEALED_SHINSHU, 47),
                                                           mandatory_enemies=[OkamiEnemies.GREEN_IMP,
                                                                              OkamiEnemies.RED_IMP,
-                                                                             OkamiEnemies.YELLOW_IMP]),
+                                                                             OkamiEnemies.YELLOW_IMP],location_groups=["locations_arc1","locations_shinshu"]),
         # Probably should find a better name for this one
         "Shinshu Field - Buried chest on ledge": LocData(container_check_id(MapIds.HEALED_SHINSHU, 50),
-                                                         type=LocationType.BURIED_CHEST),
+                                                         type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried chest near Ovens": LocData(container_check_id(MapIds.HEALED_SHINSHU, 78),
-                                                           type=LocationType.BURIED_CHEST),
+                                                           type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         # This is the cherry bomb tutorial. Need to check what happens if you blow the wall before doing the tutorial.
         "Shinshu Field - In Bombable cave near Tama's house": LocData(container_check_id(MapIds.HEALED_SHINSHU, 82),
-                                                                      cherry_bomb_level=1),
+                                                                      cherry_bomb_level=1,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - In Bombable cave near cat statue": LocData(container_check_id(MapIds.HEALED_SHINSHU, 83),
-                                                                    cherry_bomb_level=1),
+                                                                    cherry_bomb_level=1,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried Chest in leaf pile near Tama's house": LocData(
             container_check_id(MapIds.HEALED_SHINSHU, 86),
-            type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+            type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Chest on Big Torii": LocData(container_check_id(MapIds.HEALED_SHINSHU, 89),
-                                                      required_brush_techniques=[BrushTechniques.WATERSPOUT]),
+                                                      required_brush_techniques=[BrushTechniques.WATERSPOUT],location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Freestanding chest in front of guardian sapling": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 95)),
+            container_check_id(MapIds.HEALED_SHINSHU, 95),location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Freestanding chest near Agata Forest Cave": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 96)),
+            container_check_id(MapIds.HEALED_SHINSHU, 96),location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Freestanding chest near Tama's house": LocData(container_check_id(MapIds.HEALED_SHINSHU, 117)),
         "Shinshu Field - Buried Chest in burning leaf pile behind Dojo": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 118), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE)
+            container_check_id(MapIds.HEALED_SHINSHU, 118), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_shinshu"])
     },
 
     RegionNames.TAMA_HOUSE: {
         "Shinshu Field - Bakugami": LocData(brush_check_id(25), type=LocationType.CONSTELLATION,
-                                            special_rule=night_time_check_rule,progress_type=LocationProgressType.EXCLUDED)  # bit 25
+                                            special_rule=night_time_check_rule,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_shinshu"])  # bit 25
     },
 
     RegionNames.SHINSHU_PLATEAU: {
         "Shinshu Field - Buried Chest on Plateau near Ovens": LocData(container_check_id(MapIds.HEALED_SHINSHU, 113),
-                                                                      type=LocationType.BURIED_CHEST),
+                                                                      type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried Chest on Plateau near Eastmost Clover": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 91), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_SHINSHU, 91), type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Freestanding chest on Plateau behind Thunderhead": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 97)),
+            container_check_id(MapIds.HEALED_SHINSHU, 97),location_groups=["locations_arc1","locations_shinshu"]),
         "Shinshu Field - Buried Chest on Plateau near Thunderhead": LocData(
-            container_check_id(MapIds.HEALED_SHINSHU, 99), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_SHINSHU, 99), type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_shinshu"]),
     }
 }
 
 # These are added separately and conditionally created based on RandomizeShops option
 shop_locations = {
     RegionNames.SHINSHU_FIELD: {
-        "Shinshu Field - Shop Slot 1": LocData(shop_check_id(18, 0), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 2": LocData(shop_check_id(18, 1), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 3": LocData(shop_check_id(18, 2), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 4": LocData(shop_check_id(18, 3), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 5": LocData(shop_check_id(18, 4), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 6": LocData(shop_check_id(18, 5), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 7": LocData(shop_check_id(18, 6), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 8": LocData(shop_check_id(18, 7), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 9": LocData(shop_check_id(18, 8), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 10": LocData(shop_check_id(18, 9), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 11": LocData(shop_check_id(18, 10), type=LocationType.SHOP),
-        "Shinshu Field - Shop Slot 12": LocData(shop_check_id(18, 11), type=LocationType.SHOP),
+        "Shinshu Field - Shop Slot 1": LocData(shop_check_id(18, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 2": LocData(shop_check_id(18, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 3": LocData(shop_check_id(18, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 4": LocData(shop_check_id(18, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 5": LocData(shop_check_id(18, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 6": LocData(shop_check_id(18, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 7": LocData(shop_check_id(18, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 8": LocData(shop_check_id(18, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 9": LocData(shop_check_id(18, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 10": LocData(shop_check_id(18, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 11": LocData(shop_check_id(18, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
+        "Shinshu Field - Shop Slot 12": LocData(shop_check_id(18, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_shinshu"]),
     }
 }
 

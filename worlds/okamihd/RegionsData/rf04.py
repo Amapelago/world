@@ -64,86 +64,86 @@ locations = {
     RegionNames.AGATA_FOREST: {
         # the names here could be better.
         "Agata Forest - Treasure Bud near big rocks": LocData(container_check_id(MapIds.HEALED_AGATA, 0),
-                                                              type=LocationType.TREASURE_BUD),
+                                                              type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud on lone tree island next to big rocks": LocData(
-            container_check_id(MapIds.HEALED_AGATA, 1), type=LocationType.TREASURE_BUD),
+            container_check_id(MapIds.HEALED_AGATA, 1), type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud near big rocks 2": LocData(container_check_id(MapIds.HEALED_AGATA, 2),
-                                                                type=LocationType.TREASURE_BUD),
+                                                                type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud on lone tree island near Kokari": LocData(
-            container_check_id(MapIds.HEALED_AGATA, 3), type=LocationType.TREASURE_BUD),
+            container_check_id(MapIds.HEALED_AGATA, 3), type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud near Karude's house": LocData(container_check_id(MapIds.HEALED_AGATA, 4),
-                                                                   type=LocationType.TREASURE_BUD),
+                                                                   type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud near Karude's house cursed patch": LocData(
-            container_check_id(MapIds.HEALED_AGATA, 5), type=LocationType.TREASURE_BUD),
+            container_check_id(MapIds.HEALED_AGATA, 5), type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud near waterfall": LocData(container_check_id(MapIds.HEALED_AGATA, 6),
-                                                              type=LocationType.TREASURE_BUD),
+                                                              type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud near Mme. Fawn's Cave": LocData(container_check_id(MapIds.HEALED_AGATA, 7),
-                                                                     type=LocationType.TREASURE_BUD),
+                                                                     type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud on center lone tree island": LocData(container_check_id(MapIds.HEALED_AGATA, 8),
-                                                                          type=LocationType.TREASURE_BUD),
+                                                                          type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Treasure Bud inside tree at Hitoshio Spring": LocData(
             container_check_id(MapIds.HEALED_AGATA, 17), type=LocationType.TREASURE_BUD,
-            required_brush_techniques=[BrushTechniques.GREENSPROUT_BLOOM]),
-        "Agata Forest - Chest at Guardian Sapling": LocData(container_check_id(MapIds.HEALED_AGATA, 18)),
+            required_brush_techniques=[BrushTechniques.GREENSPROUT_BLOOM],location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Chest at Guardian Sapling": LocData(container_check_id(MapIds.HEALED_AGATA, 18),location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Buried chest on ledge near Tsuta Ruins Entrance": LocData(
-            container_check_id(MapIds.HEALED_AGATA, 19), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_AGATA, 19), type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_agata"]),
 
         "Agata Forest - Chest on top of the big tree at Hitoshio Spring": LocData(
             container_check_id(MapIds.HEALED_AGATA, 23), type=LocationType.UNDERWATER_CHEST,
             required_brush_techniques=[
-                BrushTechniques.GREENSPROUT_VINE]),
+                BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Freestanding stray Bead": LocData(container_check_id(MapIds.HEALED_AGATA, 24),
                                                           required_brush_techniques=[BrushTechniques.GREENSPROUT_VINE],
-                                                          type=LocationType.FREESTANDING_ITEM),
+                                                          type=LocationType.FREESTANDING_ITEM,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Freestanding Bull Horn": LocData(container_check_id(MapIds.HEALED_AGATA, 25),
                                                          required_brush_techniques=[BrushTechniques.GREENSPROUT_VINE],
-                                                         type=LocationType.FREESTANDING_ITEM),
+                                                         type=LocationType.FREESTANDING_ITEM,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Buried Chest on Lake shore": LocData(container_check_id(MapIds.HEALED_AGATA, 32),
-                                                             type=LocationType.BURIED_CHEST),
+                                                             type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Buried Chest behind Karude's house": LocData(container_check_id(MapIds.HEALED_AGATA, 33),
-                                                                     type=LocationType.BURIED_CHEST),
+                                                                     type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Buried Chest on center lone tree island": LocData(container_check_id(MapIds.HEALED_AGATA, 34),
-                                                                          type=LocationType.BURIED_CHEST),
+                                                                          type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Chest under leaf pile near Shinshu Field entrance": LocData(
             container_check_id(MapIds.HEALED_AGATA, 43),
-            type=LocationType.BURIED_UNDER_LEAF_PILE),
+            type=LocationType.BURIED_UNDER_LEAF_PILE,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Buried Chest under leaf pile near shortcut": LocData(
-            container_check_id(MapIds.HEALED_AGATA, 44), type=LocationType.BURIED_UNDER_LEAF_PILE),
+            container_check_id(MapIds.HEALED_AGATA, 44), type=LocationType.BURIED_UNDER_LEAF_PILE,location_groups=["locations_arc1","locations_agata"]),
 
         "Agata Forest - Buried chest near Tsuta Ruins entrance": LocData(container_check_id(MapIds.HEALED_AGATA, 46),
-                                                                         type=LocationType.STONE_BURIED_CHEST),
+                                                                         type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc1","locations_agata"]),
 
-        "Agata Forest - Chest near Kiba": LocData(container_check_id(MapIds.HEALED_AGATA, 49)),
-        "Agata Forest - Chest near Tusta ruins door": LocData(container_check_id(MapIds.HEALED_AGATA, 50)),
+        "Agata Forest - Chest near Kiba": LocData(container_check_id(MapIds.HEALED_AGATA, 49),location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Chest near Tusta ruins door": LocData(container_check_id(MapIds.HEALED_AGATA, 50),location_groups=["locations_arc1","locations_agata"]),
         ## Special check - gives Tsuta Ruins Key
         "Agata Forest - Fish Giant Salmon with Kokari": LocData(77, power_slash_level=1,
-                                                                progress_type=LocationProgressType.EXCLUDED),
+                                                                progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Yumigami": LocData(brush_check_id(18), type=LocationType.CONSTELLATION,  # bit 18
                                            required_items_events=["Agata Forest - Fish Whopper with Kokari"],
-                                           progress_type=LocationProgressType.EXCLUDED)
+                                           progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_agata"])
     },
     RegionNames.AGATA_FOREST_TAKA: {
-        "Agata Forest - Chest near Taka Entrance": LocData(container_check_id(MapIds.HEALED_AGATA, 47)),
+        "Agata Forest - Chest near Taka Entrance": LocData(container_check_id(MapIds.HEALED_AGATA, 47),location_groups=["locations_arc1","locations_agata"]),
         "Agata Forest - Chest under leaf pile near Taka Entrance": LocData(container_check_id(MapIds.HEALED_AGATA, 45),
-                                                                           type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE)
+                                                                           type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_agata"])
 
     }
 }
 
 shop_locations = {
     RegionNames.AGATA_FOREST: {
-        "Agata Forest - Shop Slot 1": LocData(shop_check_id(0, 0), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 2": LocData(shop_check_id(0, 1), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 3": LocData(shop_check_id(0, 2), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 4": LocData(shop_check_id(0, 3), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 5": LocData(shop_check_id(0, 4), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 6": LocData(shop_check_id(0, 5), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 7": LocData(shop_check_id(0, 6), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 8": LocData(shop_check_id(0, 7), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 9": LocData(shop_check_id(0, 8), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 10": LocData(shop_check_id(0, 9), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 11": LocData(shop_check_id(0, 10), type=LocationType.SHOP),
-        "Agata Forest - Shop Slot 12": LocData(shop_check_id(0, 11), type=LocationType.SHOP),
+        "Agata Forest - Shop Slot 1": LocData(shop_check_id(0, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 2": LocData(shop_check_id(0, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 3": LocData(shop_check_id(0, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 4": LocData(shop_check_id(0, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 5": LocData(shop_check_id(0, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 6": LocData(shop_check_id(0, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 7": LocData(shop_check_id(0, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 8": LocData(shop_check_id(0, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 9": LocData(shop_check_id(0, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 10": LocData(shop_check_id(0, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 11": LocData(shop_check_id(0, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
+        "Agata Forest - Shop Slot 12": LocData(shop_check_id(0, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_agata"]),
     }
 }
 warps = {

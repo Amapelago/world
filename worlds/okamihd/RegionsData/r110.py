@@ -235,117 +235,117 @@ locations = {
     RegionNames.MOON_CAVE: {
         "Moon Cave - 1F Chest on ledge in the kitchen": LocData(container_check_id(MapIds.MOON_CAVE, 11),
                                                                 required_items_events=[
-                                                                    "Moon Cave - 1F Free Ajimi from soup"]),
+                                                                    "Moon Cave - 1F Free Ajimi from soup"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 1F Frozen Chest after Black Demon Horn": LocData(container_check_id(MapIds.MOON_CAVE, 7),
                                                                       type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
                                                                       special_rule=moon_cave_fire_rule,
                                                                       required_items_events=[
-                                                                          "Moon Cave - 4F Black Demon Horn Torii"]),
+                                                                          "Moon Cave - 4F Black Demon Horn Torii"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 1F Chest after fire eye": LocData(container_check_id(MapIds.MOON_CAVE, 8),
-                                                       required_items_events=["Moon Cave - 3F Cursed Fire Eye Torii"]),
+                                                       required_items_events=["Moon Cave - 3F Cursed Fire Eye Torii"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     },
     RegionNames.MOON_CAVE_B1F_LAKE: {
         "Moon Cave - B1F Chest on other side of Lake": LocData(container_check_id(MapIds.MOON_CAVE, 13),
-                                                               needs_long_swim=True),
+                                                               needs_long_swim=True,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - B1F Chest behind ice": LocData(container_check_id(MapIds.MOON_CAVE, 14), needs_long_swim=True,
-                                                    special_rule=moon_cave_fire_rule)
+                                                    special_rule=moon_cave_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_1F_LOCKED_CAVE: {
         "Moon Cave - 1F locked cave Treasure bud behind bombable wall": LocData(
-            container_check_id(MapIds.MOON_CAVE, 10), type=LocationType.TREASURE_BUD)
+            container_check_id(MapIds.MOON_CAVE, 10), type=LocationType.TREASURE_BUD,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_1F_LOCKED_CAVE_BACK: {
         "Moon Cave - Ogre Liver Chest": LocData(container_check_id(MapIds.MOON_CAVE, 0),
-                                                required_items_events=["Moon Cave - Mandatory Ogre Encounter"])
+                                                required_items_events=["Moon Cave - Mandatory Ogre Encounter"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
 
     },
     RegionNames.MOON_CAVE_B2F_LIFT: {
-        "Moon Cave - B2F Chest on ledge near eyes door": LocData(container_check_id(MapIds.MOON_CAVE, 15))
+        "Moon Cave - B2F Chest on ledge near eyes door": LocData(container_check_id(MapIds.MOON_CAVE, 15),location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_KITCHEN_BACK: {
         "Moon Cave - Ice Lips Chest": LocData(container_check_id(MapIds.MOON_CAVE, 2),
-                                              required_items_events=["Moon Cave - 1F Cursed Door in kitchen back"]),
+                                              required_items_events=["Moon Cave - 1F Cursed Door in kitchen back"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     },
     RegionNames.MOON_CAVE_B2F_FROZEN_STATUE: {
         "Moon Cave - Moegami": LocData(brush_check_id(10), type=LocationType.CONSTELLATION,
-                                       progress_type=LocationProgressType.EXCLUDED)  # bit 10
+                                       progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])  # bit 10
     },
     RegionNames.MOON_CAVE_B2F_BOMBABLE: {
-        "Moon Cave - B2F Chest behind bombable wall": LocData(container_check_id(MapIds.MOON_CAVE, 4))
+        "Moon Cave - B2F Chest behind bombable wall": LocData(container_check_id(MapIds.MOON_CAVE, 4),location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_3F_SAND: {
-        "Moon Cave - 3F Map Chest after ball puzzle": LocData(container_check_id(MapIds.MOON_CAVE, 9))
+        "Moon Cave - 3F Map Chest after ball puzzle": LocData(container_check_id(MapIds.MOON_CAVE, 9),location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_2F_SAND_PIT: {
-        "Moon Cave - 3F Chest in sand pit": LocData(container_check_id(MapIds.MOON_CAVE, 16)),
+        "Moon Cave - 3F Chest in sand pit": LocData(container_check_id(MapIds.MOON_CAVE, 16),location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     },
     RegionNames.MOON_CAVE_2F_RAFTERS_CHEST: {
-        "Moon Cave - 2F Rafters Chest": LocData(container_check_id(MapIds.MOON_CAVE, 5)),
+        "Moon Cave - 2F Rafters Chest": LocData(container_check_id(MapIds.MOON_CAVE, 5),location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     },
     RegionNames.MOON_CAVE_3F_RAFTERS_AFTER_SAND: {
         "Moon Cave - 3F Frozen Chest near merchant": LocData(container_check_id(MapIds.MOON_CAVE, 12),
                                                              type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                             special_rule=moon_cave_fire_rule),
+                                                             special_rule=moon_cave_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
 
     },
     RegionNames.MOON_CAVE_3F_FIRE_EYE: {
         "Moon Cave - 3F Left Frozen Chest after Fire eye room": LocData(container_check_id(MapIds.MOON_CAVE, 19),
                                                                         type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                                        special_rule=moon_cave_fire_rule),
+                                                                        special_rule=moon_cave_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 3F Middle Frozen Chest after Fire eye room": LocData(container_check_id(MapIds.MOON_CAVE, 17),
                                                                           type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                                          special_rule=moon_cave_fire_rule),
+                                                                          special_rule=moon_cave_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 3F Right Frozen Chest after Fire eye room": LocData(container_check_id(MapIds.MOON_CAVE, 18),
                                                                          type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                                         special_rule=moon_cave_fire_rule),
+                                                                         special_rule=moon_cave_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 3F Fire Eye Chest": LocData(container_check_id(MapIds.MOON_CAVE, 3),
-                                                 required_items_events=["Moon Cave - 3F Cursed Fire Eye Torii"])
+                                                 required_items_events=["Moon Cave - 3F Cursed Fire Eye Torii"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_4F_AFTER_CANON: {
         "Moon Cave - 4F Lower ledge Frozen Chest": LocData(container_check_id(MapIds.MOON_CAVE, 20),
                                                            type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                           special_rule=moon_cave_4f_fire_rule),
+                                                           special_rule=moon_cave_4f_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 4F Upper ledge Frozen Chest": LocData(container_check_id(MapIds.MOON_CAVE, 21),
                                                            type=LocationType.FROZEN_CHEST_SPECIAL_SOURCE,
-                                                           special_rule=moon_cave_4f_fire_rule),
+                                                           special_rule=moon_cave_4f_fire_rule,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
         "Moon Cave - 4F Black Demon Horn Chest": LocData(container_check_id(MapIds.MOON_CAVE, 1),
                                                          required_items_events=[
-                                                             "Moon Cave - 4F Black Demon Horn Torii"])
+                                                             "Moon Cave - 4F Black Demon Horn Torii"],location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     },
     RegionNames.MOON_CAVE_OROCHI: {
         ## Cutscene
         "Moon Cave - Orochi Reward": LocData(container_check_id(MapIds.MOON_CAVE, 22),
-                                             progress_type=LocationProgressType.EXCLUDED)
+                                             progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"])
     }
 }
 
 shop_locations = {
     RegionNames.MOON_CAVE_3F_RAFTERS_AFTER_SAND: {
-        "Moon Cave - 3F merchant Shop Slot 1": LocData(shop_check_id(9, 0), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 2": LocData(shop_check_id(9, 1), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 3": LocData(shop_check_id(9, 2), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 4": LocData(shop_check_id(9, 3), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 5": LocData(shop_check_id(9, 4), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 6": LocData(shop_check_id(9, 5), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 7": LocData(shop_check_id(9, 6), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 8": LocData(shop_check_id(9, 7), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 9": LocData(shop_check_id(9, 8), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 10": LocData(shop_check_id(9, 9), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 11": LocData(shop_check_id(9, 10), type=LocationType.SHOP),
-        "Moon Cave - 3F merchant Shop Slot 12": LocData(shop_check_id(9, 11), type=LocationType.SHOP),
+        "Moon Cave - 3F merchant Shop Slot 1": LocData(shop_check_id(9, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 2": LocData(shop_check_id(9, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 3": LocData(shop_check_id(9, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 4": LocData(shop_check_id(9, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 5": LocData(shop_check_id(9, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 6": LocData(shop_check_id(9, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 7": LocData(shop_check_id(9, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 8": LocData(shop_check_id(9, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 9": LocData(shop_check_id(9, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 10": LocData(shop_check_id(9, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 11": LocData(shop_check_id(9, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - 3F merchant Shop Slot 12": LocData(shop_check_id(9, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     },
     RegionNames.MOON_CAVE_OROCHI: {
-        "Moon Cave - Merchant Before Orochi Shop Slot 1": LocData(shop_check_id(10, 0), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 2": LocData(shop_check_id(10, 1), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 3": LocData(shop_check_id(10, 2), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 4": LocData(shop_check_id(10, 3), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 5": LocData(shop_check_id(10, 4), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 6": LocData(shop_check_id(10, 5), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 7": LocData(shop_check_id(10, 6), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 8": LocData(shop_check_id(10, 7), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 9": LocData(shop_check_id(10, 8), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 10": LocData(shop_check_id(10, 9), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 11": LocData(shop_check_id(10, 10), type=LocationType.SHOP),
-        "Moon Cave - Merchant Before Orochi Shop Slot 12": LocData(shop_check_id(10, 11), type=LocationType.SHOP),
+        "Moon Cave - Merchant Before Orochi Shop Slot 1": LocData(shop_check_id(10, 0), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 2": LocData(shop_check_id(10, 1), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 3": LocData(shop_check_id(10, 2), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 4": LocData(shop_check_id(10, 3), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 5": LocData(shop_check_id(10, 4), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 6": LocData(shop_check_id(10, 5), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 7": LocData(shop_check_id(10, 6), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 8": LocData(shop_check_id(10, 7), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 9": LocData(shop_check_id(10, 8), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 10": LocData(shop_check_id(10, 9), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 11": LocData(shop_check_id(10, 10), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
+        "Moon Cave - Merchant Before Orochi Shop Slot 12": LocData(shop_check_id(10, 11), type=LocationType.SHOP,location_groups=["locations_arc1","locations_dungeons","locations_moon_cave"]),
     }
 }

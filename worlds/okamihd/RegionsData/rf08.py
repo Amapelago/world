@@ -37,44 +37,44 @@ locations = {
         "Taka Pass - Chest under leaf pile near Guardian Sapling": LocData(container_check_id(MapIds.HEALED_TAKA, 42),
                                                                            type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,
                                                                            required_items_events=[
-                                                                               "Taka pass - Restore Bridge to Guardian Sapling"]),
+                                                                               "Taka pass - Restore Bridge to Guardian Sapling"],location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest on top of big rock above ledge": LocData(container_check_id(MapIds.HEALED_TAKA, 0),
                                                                     required_brush_techniques=[
-                                                                        BrushTechniques.GREENSPROUT_VINE]),
+                                                                        BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_taka"]),
         # Find better names for those 2 a
         "Taka Pass - Chest under leaf pile after cave": LocData(container_check_id(MapIds.HEALED_TAKA, 41),
-                                                                type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+                                                                type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest under leaf pile near cave west": LocData(container_check_id(MapIds.HEALED_TAKA, 62),
-                                                                    type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+                                                                    type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
 
         "Taka Pass - Chest under leaf pile near Ultimate Origin mirror": LocData(
-            container_check_id(MapIds.HEALED_TAKA, 60), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+            container_check_id(MapIds.HEALED_TAKA, 60), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest on top of Cutters' House": LocData(container_check_id(MapIds.HEALED_TAKA, 1),
                                                               required_brush_techniques=[
-                                                                  BrushTechniques.GREENSPROUT_VINE]),
+                                                                  BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest across banners": LocData(container_check_id(MapIds.HEALED_TAKA, 3),
                                                     required_brush_techniques=[BrushTechniques.GREENSPROUT_VINE,
-                                                                               BrushTechniques.GALESTORM]),
+                                                                               BrushTechniques.GALESTORM],location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Buried chest near Cutters' House": LocData(container_check_id(MapIds.HEALED_TAKA, 25),
-                                                                type=LocationType.BURIED_CHEST),
+                                                                type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Buried chest near mermaid spring": LocData(container_check_id(MapIds.HEALED_TAKA, 32),
-                                                                type=LocationType.BURIED_CHEST),
+                                                                type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Buried chest near tea house": LocData(container_check_id(MapIds.HEALED_TAKA, 36),
-                                                           type=LocationType.BURIED_CHEST),
+                                                           type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Buried chest near treasure hunter": LocData(container_check_id(MapIds.HEALED_TAKA, 37),
-                                                                 type=LocationType.BURIED_CHEST),
+                                                                 type=LocationType.BURIED_CHEST,location_groups=["locations_arc1","locations_taka"]),
         # Find a better name
         "Taka Pass - Buried under leaf pile near city checkpoint exit": LocData(
-            container_check_id(MapIds.HEALED_TAKA, 38), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+            container_check_id(MapIds.HEALED_TAKA, 38), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         # Find out which house
         "Taka Pass - Chest under leaf pile behind Cutters' House": LocData(container_check_id(MapIds.HEALED_TAKA, 43),
-                                                                           type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+                                                                           type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest under leaf pile near mermaid spring": LocData(container_check_id(MapIds.HEALED_TAKA, 44),
-                                                                         type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+                                                                         type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest under leaf pile near agata forest entrance": LocData(
-            container_check_id(MapIds.HEALED_TAKA, 59), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+            container_check_id(MapIds.HEALED_TAKA, 59), type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
         "Taka Pass - Chest under leaf pile near moles gang": LocData(container_check_id(MapIds.HEALED_TAKA, 61),
-                                                                     type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE),
+                                                                     type=LocationType.BURIED_UNDER_LEAF_PILE_NO_FIRE_SOURCE,location_groups=["locations_arc1","locations_taka"]),
     }
 
 }

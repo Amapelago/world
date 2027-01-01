@@ -30,14 +30,14 @@ locations = {
                                                                  "Oni Island - Sidescroller start wheels",
                                                                  "Holy Eagle"], power_slash_level=1,
                                                              required_brush_techniques=[BrushTechniques.CATWALK,
-                                                                                        BrushTechniques.GREENSPROUT_VINE]),
+                                                                                        BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - Chest in sidescroller west secret passage": LocData(
             container_check_id(MapIds.ONI_ISLAND_SIDESCROLLER, 0),
             required_items_events=[
                 "Oni Island - Sidescroller start wheels",
                 "Holy Eagle"], power_slash_level=1,
             required_brush_techniques=[BrushTechniques.CATWALK,
-                                       BrushTechniques.GREENSPROUT_VINE]),
+                                       BrushTechniques.GREENSPROUT_VINE],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     }
 
 }

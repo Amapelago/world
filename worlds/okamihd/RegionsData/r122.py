@@ -27,13 +27,13 @@ events = {
 }
 locations = {
     RegionNames.RIVER_OF_THE_HEAVENS_KAMIKI: {
-        "River of the Heavens - Ledge Chest": LocData(container_check_id(MapIds.RIVER_OF_THE_HEAVENS, 0)),
+        "River of the Heavens - Ledge Chest": LocData(container_check_id(MapIds.RIVER_OF_THE_HEAVENS, 0),location_groups=["locations_arc1","locations_heavens"]),
         # spawn_idx=0, Holy Bone S
-        "River of the Heavens - Yomigami": LocData(brush_check_id(22), type=LocationType.CONSTELLATION),
+        "River of the Heavens - Yomigami": LocData(brush_check_id(22), type=LocationType.CONSTELLATION,location_groups=["locations_arc1","locations_heavens"]),
         # Brush acquisition (bit 22)
     },
     RegionNames.RIVER_OF_THE_HEAVENS_NAGI: {
-        "River of the Heavens - Astral Pouch": LocData(container_check_id(MapIds.RIVER_OF_THE_HEAVENS, 12)),
+        "River of the Heavens - Astral Pouch": LocData(container_check_id(MapIds.RIVER_OF_THE_HEAVENS, 12),location_groups=["locations_arc1","locations_heavens"]),
         # spawn_idx=12, Astral Pouch
     }
 }

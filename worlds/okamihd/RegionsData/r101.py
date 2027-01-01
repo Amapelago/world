@@ -19,8 +19,8 @@ events = {
 locations = {
     RegionNames.CAVE_OF_NAGI: {
         # Containers in this file are at level 0x101.
-        "Cave of Nagi - Stray Bead Chest": LocData(container_check_id(MapIds.CAVE_OF_NAGI, 14)),  # Stray Bead
-        "Cave of Nagi - Tachigami": LocData(brush_check_id(12), type=LocationType.CONSTELLATION,required_items_events=["Cave of Nagi - Repair statue"]),  # Power Slash
+        "Cave of Nagi - Stray Bead Chest": LocData(container_check_id(MapIds.CAVE_OF_NAGI, 14),location_groups=["locations_arc1","locations_nagi"]),  # Stray Bead
+        "Cave of Nagi - Tachigami": LocData(brush_check_id(12), type=LocationType.CONSTELLATION,required_items_events=["Cave of Nagi - Repair statue"],location_groups=["locations_arc1","locations_nagi"]),  # Power Slash
     },
 
 }
