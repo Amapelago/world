@@ -89,121 +89,121 @@ events = {
 locations = {
     RegionNames.RYOSHIMA_COAST: {
         "Ryoshima Coast - Buried Chest behind temple": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 0),
-                                                               type=LocationType.BURIED_CHEST),
-        "Ryoshima Coast - Freestanding Chest at Pier's Edge": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 31)),
-        "Ryoshima Coast - Eastern Clam on Beach": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 49)),
+                                                               type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Freestanding Chest at Pier's Edge": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 31),location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Eastern Clam on Beach": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 49),location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Eastern Underwater clam on Beach": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 51),
-                                                                     type=LocationType.UNDERWATER_CHEST_SHALLOW),
+                                                                     type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Center Underwater clam on Beach": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 52),
-                                                                    type=LocationType.UNDERWATER_CHEST_SHALLOW),
+                                                                    type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Western Underwater clam on Beach east of Pier": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 53), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 53), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Nothern Underwater Clam west of Lunar turret": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 55), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 55), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Southern Underwater Clam west of Lunar turret": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 56), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 56), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Buried Chest east of pier ramp": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 60), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 60), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Buried Chest on ledge near pier": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 61), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 61), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.RYOSHIMA_COAST_SEA: {
         "Ryoshima Coast - Underwater Clam southwest of ultimate origin mirror": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 57), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 57), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Eastmost Underwater Clam, south of city checkpoint warp": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 58), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 58), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater Clam southeast of ultimate origin mirror": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 59), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 59), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.RYOSHIMA_COAST_SEA_FAR:{
         "Ryoshima Coast - Clam on southernmost rocks": LocData(
             container_check_id(MapIds.HEALED_RYOSHIMA, 5)),
-        "Ryoshima Coast - Clam between shimenawa rocks": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 24)),
+        "Ryoshima Coast - Clam between shimenawa rocks": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 24),location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Southern underwater Clam between shimenawa rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 37), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 37), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Northern underwater Clam between shimenawa rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 38), type=LocationType.UNDERWATER_CHEST_SHALLOW),
-        "Ryoshima Coast - Clam on easternmost rocks": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 25)),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 38), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Clam on easternmost rocks": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 25),location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater Clam on southernmost rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 35), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 35), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Clam on rocks northwest of shimenawa rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 39)),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 39),location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - North Underwater clam on rocks northwest of shimenawa rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 40), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 40), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - South Underwater clam on rocks northwest of shimenawa rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 41), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 41), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         # For whatever reason, the ship is on opposite sides between the map and in game.
         "Ryoshima Coast - Underwater clam on underwater rocks east of sunken ship": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 42), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 42), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater clam on underwater rocks south of ultimate origin mirror": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 43), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 43), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater Clam on easternmost rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 44), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 44), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater Clam on easternmost underwater rocks": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 45), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 45), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - East Underwater Clam on rocks south of Sunken Ship": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 46), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 46), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - West Underwater Clam on rocks south of Sunken Ship": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 47), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 47), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.RYOSHIMA_COAST_DOJO: {
         "Ryoshima Coast - Stone Buried Chest near Dojo": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 6),
-                                                                 type=LocationType.STONE_BURIED_CHEST),
+                                                                 type=LocationType.STONE_BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Chest on top of dojo Lunar Turret": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 29),
                                                                       required_items_events=[
-                                                                          "Holy Eagle"]),
+                                                                          "Holy Eagle"],location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Freestanding chest on bottom of dojo island": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 30)),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 30),location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Underwater Clam in dojo island bombable room": LocData(
             container_check_id(MapIds.HEALED_RYOSHIMA, 2), type=LocationType.UNDERWATER_CHEST_SHALLOW,
-            cherry_bomb_level=1),
+            cherry_bomb_level=1,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.RYOSHIMA_COAST_SHIP_TOP: {
-        "Ryoshima Coast - Left Chest on top of Sunken Ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 20)),
-        "Ryoshima Coast - Right Chest on top of Sunken Ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 21))
+        "Ryoshima Coast - Left Chest on top of Sunken Ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 20),location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Right Chest on top of Sunken Ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 21),location_groups=["locations_arc2","locations_ryohsima"])
     },
     RegionNames.RYOSHIMA_COAST_CATWALK_TOWER: {
-        "Ryoshima Coast - Chest on top of catwalk tower": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 22))
+        "Ryoshima Coast - Chest on top of catwalk tower": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 22),location_groups=["locations_arc2","locations_ryohsima"])
     },
     RegionNames.RYOSHIMA_COAST_SEIAN: {
         "Ryoshima Coast - Buried chest on ledge near Seian city entrance": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 33), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.HEALED_RYOSHIMA, 33), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Freestanding chest near Seian city entrance stake fence": LocData(
-            container_check_id(MapIds.HEALED_RYOSHIMA, 34))
+            container_check_id(MapIds.HEALED_RYOSHIMA, 34),location_groups=["locations_arc2","locations_ryohsima"])
     },
     RegionNames.RYOSHIMA_COAST_LUNAR_LAGOON: {
         "Ryoshima Coast - Buried Clam behind Sunken ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 36),
-                                                                   type=LocationType.BURIED_CHEST),
+                                                                   type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Buried Clam in front of Sunken ship": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 48),
-                                                                        type=LocationType.BURIED_CHEST),
+                                                                        type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
         "Ryoshima Coast - Buried Clam in Lunar lagoon near rocks": LocData(
             container_check_id(MapIds.HEALED_RYOSHIMA, 50),
-            type=LocationType.BURIED_CHEST),
+            type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.RYOSHIMA_COAST_WEST_PIER: {
         "Ryoshima Coast - Underwater clam, west of Pier": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 54),
-                                                                  type=LocationType.UNDERWATER_CHEST_SHALLOW),
+                                                                  type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_ryohsima"]),
     },
     RegionNames.ANKOKU_TEMPLE: {
-        "Ryoshima Coast - Chest inside Ankoku Temple": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 63))
+        "Ryoshima Coast - Chest inside Ankoku Temple": LocData(container_check_id(MapIds.HEALED_RYOSHIMA, 63),location_groups=["locations_arc2","locations_ryohsima"])
     }
 
 }
 
 shop_locations = {
     RegionNames.RYOSHIMA_COAST: {
-        "Ryoshima Coast - Shop Slot 1": LocData(shop_check_id(14, 0), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 2": LocData(shop_check_id(14, 1), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 3": LocData(shop_check_id(14, 2), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 4": LocData(shop_check_id(14, 3), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 5": LocData(shop_check_id(14, 4), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 6": LocData(shop_check_id(14, 5), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 7": LocData(shop_check_id(14, 6), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 8": LocData(shop_check_id(14, 7), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 9": LocData(shop_check_id(14, 8), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 10": LocData(shop_check_id(14, 9), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 11": LocData(shop_check_id(14, 10), type=LocationType.SHOP),
-        "Ryoshima Coast - Shop Slot 12": LocData(shop_check_id(14, 11), type=LocationType.SHOP),
+        "Ryoshima Coast - Shop Slot 1": LocData(shop_check_id(14, 0), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 2": LocData(shop_check_id(14, 1), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 3": LocData(shop_check_id(14, 2), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 4": LocData(shop_check_id(14, 3), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 5": LocData(shop_check_id(14, 4), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 6": LocData(shop_check_id(14, 5), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 7": LocData(shop_check_id(14, 6), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 8": LocData(shop_check_id(14, 7), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 9": LocData(shop_check_id(14, 8), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 10": LocData(shop_check_id(14, 9), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 11": LocData(shop_check_id(14, 10), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
+        "Ryoshima Coast - Shop Slot 12": LocData(shop_check_id(14, 11), type=LocationType.SHOP,location_groups=["locations_arc2","locations_ryohsima"]),
     }
 }
 

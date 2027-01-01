@@ -90,54 +90,54 @@ locations = {
     RegionNames.IMPERIAL_PALACE_SMALL_ENTRANCE: {
         # Tutorial for "Launching" Issun
         "Imperial Palace - Chest at entrance": LocData(container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 0),
-                                                       type=LocationType.LOCKED_CHEST),
+                                                       type=LocationType.LOCKED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - Locked Chest in poison puddle": LocData(container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 14),
-                                                                   type=LocationType.LOCKED_CHEST),
+                                                                   type=LocationType.LOCKED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - Freestanding Chest on poison puddle rocks": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 10))
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 10),location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     },
     RegionNames.IMPERIAL_PALACE_FEET_HELL: {
         "Imperial Palace - Chest in feet hell northern alcove": LocData(
             container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 1),
-            required_items_events=["Imperial Palace - Blow up alcove walls in feet hell"]),
+            required_items_events=["Imperial Palace - Blow up alcove walls in feet hell"],location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - Chest in feet hell southern alcove": LocData(
             container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 8),
-            required_items_events=["Imperial Palace - Blow up alcove walls in feet hell"]),
+            required_items_events=["Imperial Palace - Blow up alcove walls in feet hell"],location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
 
     },
     RegionNames.IMPERIAL_PALACE_SPIDER_CAVE_TOP: {
         "Imperial Palace - Locked Chest in spider cave webs": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 9), type=LocationType.LOCKED_CHEST
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 9), type=LocationType.LOCKED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]
         )
     },
     RegionNames.IMPERIAL_PALACE_FLASK_ROOM: {
         "Imperial Palace - Kasugami": LocData(brush_check_id(16), type=LocationType.CONSTELLATION,
                                               required_brush_techniques=[BrushTechniques.GALESTORM],
-                                              power_slash_level=1,progress_type=LocationProgressType.EXCLUDED)
+                                              power_slash_level=1,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     },
     RegionNames.IMPERIAL_PALACE_POISON_SOZU: {
         "Imperial Palace - Locked chest near poison Sozu": LocData(container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 15),
-                                                                   type=LocationType.LOCKED_CHEST)
+                                                                   type=LocationType.LOCKED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     },
     RegionNames.IMPERIAL_PALACE_EMPERORS_ROOM: {
         "Imperial Palace - Northwest locked chest in webs above the emperor's bedroom": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 6), type=LocationType.LOCKED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 6), type=LocationType.LOCKED_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - North central chest above the emperor's bedroom": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 5)),
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 5),location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - Southwest locked chest in webs above the emperor's bedroom": LocData(
             container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 7), type=LocationType.LOCKED_CHEST,
-            special_rule=slowdown_rule)
+            special_rule=slowdown_rule,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     },
     RegionNames.IMPERIAL_PALACE_WEST_BEAM:{
         "Imperial Palace - Southmost chest on west beam above the emperor's bedroom": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 12)),
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 12),location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - Soutwest chest on west beam above the emperor's bedroom": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 11)),
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 11),location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"]),
         "Imperial Palace - center chest on west beam above the emperor's bedroom": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 13))
+            container_check_id(MapIds.IMPERIAL_PALACE_SMALL, 13),location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     },
     RegionNames.IMPERIAL_PALACE_INSIDE_EMPEROR:{
-        "Imperial Palace - Blight Reward":LocData(999,required_items_events=["Imperial Palace - Defeat Blight"],progress_type=LocationProgressType.EXCLUDED)
+        "Imperial Palace - Blight Reward":LocData(999,required_items_events=["Imperial Palace - Defeat Blight"],progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_dungeons","locations_imperial_palace","locations_imperial_palace_small"])
     }
 
 }

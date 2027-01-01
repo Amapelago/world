@@ -27,19 +27,19 @@ events = {
 }
 locations = {
     RegionNames.IMPERIAL_PALACE: {
-        "Imperial Palace - Chest near the Emperor": LocData(container_check_id(MapIds.IMPERIAL_PALACE, 6)),
+        "Imperial Palace - Chest near the Emperor": LocData(container_check_id(MapIds.IMPERIAL_PALACE, 6),location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         "Imperial Palace - Buried chest 1": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE, 4), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE, 4), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         "Imperial Palace - Buried chest 2": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE, 1), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE, 1), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         "Imperial Palace - Buried chest 3": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE, 2), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE, 2), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         "Imperial Palace - Buried chest 4": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE, 5), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE, 5), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         "Imperial Palace - Buried chest 5": LocData(
-            container_check_id(MapIds.IMPERIAL_PALACE, 3), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.IMPERIAL_PALACE, 3), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
         # FIXME: Chest not randomized for now; It only spawns when you buy mist warp. which you can't do if you already have it/
-        #"Imperial Palace - chest after buying Mist warp": LocData(container_check_id(MapIds.IMPERIAL_PALACE, 0)),
+        #"Imperial Palace - chest after buying Mist warp": LocData(container_check_id(MapIds.IMPERIAL_PALACE, 0),location_groups=["locations_arc2","locations_seian","locations_imperial_palace","locations_imperial_palace_big"]),
 
     }
 }

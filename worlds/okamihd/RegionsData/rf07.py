@@ -51,11 +51,11 @@ events = {
 locations = {
     RegionNames.TAKA_COMMON_LOGIC: {
         "Taka pass - Stray bead chest in cave pond": LocData(container_check_id(MapIds.HEALED_TAKA, 63),
-                                                             type=LocationType.UNDERWATER_CHEST),
+                                                             type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc1","locations_taka"]),
         "Taka pass - Burning chest in cave upper": LocData(container_check_id(MapIds.HEALED_TAKA, 15),
-                                                           type=LocationType.BURNING_CHEST),
+                                                           type=LocationType.BURNING_CHEST,location_groups=["locations_arc1","locations_taka"]),
         "Taka pass - Second Burning chest in cave upper": LocData(container_check_id(MapIds.HEALED_TAKA, 9),
-                                                                  type=LocationType.BURNING_CHEST_NO_WATER),
+                                                                  type=LocationType.BURNING_CHEST_NO_WATER,location_groups=["locations_arc1","locations_taka"]),
     }
 }
 

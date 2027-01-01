@@ -142,83 +142,83 @@ events = {
 locations = {
     RegionNames.ONI_ISLAND_INTERIOR_PRE_TOBI_1: {
         "Oni Island - 1F Chest above West stairs to B2F": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 2),
-                                                                  required_items_events=["Holy Eagle"]),
+                                                                  required_items_events=["Holy Eagle"],location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     },
     RegionNames.ONI_ISLAND_INTERIOR_TOBI_2_3: {
         "Oni Island - B2F Chest behind stairs after spike room": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 19))
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 19),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_TOBI_4_5: {
-        "Oni Island - 1F Chest after passage of Saws": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 3))
+        "Oni Island - 1F Chest after passage of Saws": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 3),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_TOBI_5_6: {
-        "Oni Island - 2F Chest after demonic wheels": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 4))
+        "Oni Island - 2F Chest after demonic wheels": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 4),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_LASER_BRIDGES: {
-        "Oni Island - 2F Chest after Chamber of delay": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 20)),
+        "Oni Island - 2F Chest after Chamber of delay": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 20),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 3F Right Chest in Labyrinth of Torment": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 23)),
-        "Oni Island - 3F Left Chest Labyrinth of Torment": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 22))
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 23),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - 3F Left Chest Labyrinth of Torment": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 22),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_3F_POST_LOCKJAW: {
-        "Oni Island - 3F Chest in Spike Room": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 24)),
-        "Oni Island - Gekigami": LocData(brush_check_id(8), required_brush_techniques=[BrushTechniques.REJUVENATION])
+        "Oni Island - 3F Chest in Spike Room": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 24),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Gekigami": LocData(brush_check_id(8), required_brush_techniques=[BrushTechniques.REJUVENATION],location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_3F_POST_GEKIGAMI: {
         "Oni Island - 3F Thunder Chest after Gekigami": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 21),
-                                                                type=LocationType.THUNDER_CHEST)
+                                                                type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     # see https://gamefaqs.gamespot.com/ps2/920500-okami/map/3932-oni-island-sliding-doors-of-hell-map
 
     RegionNames.ONI_ISLAND_INTERIOR_1F_SLIDING_DOORS: {
         "Oni Island - 1F Chest in Sliding Door Maze #1 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 6)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 6),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #2 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 9)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 9),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #3 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 7)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 7),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #4 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 5)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 5),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #5 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 8)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 8),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #6 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 10)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 10),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #7 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 11)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 11),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #8 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 12)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 12),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #9 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 15)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 15),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #10 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 13)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 13),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Chest in Sliding Door Maze #11 (of 11)": LocData(
-            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 14)),
+            container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 14),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     },
     RegionNames.ONI_ISLAND_INTERIOR_1F_WEST_ROOM: {
-        "Oni Island - 1F Chest in West Room": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 16))
+        "Oni Island - 1F Chest in West Room": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 16),location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
     RegionNames.ONI_ISLAND_INTERIOR_1F_STATUE: {
         "Oni Island - 1F Left Thunder chest before statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 1),
-                                                                    type=LocationType.THUNDER_CHEST),
+                                                                    type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
         "Oni Island - 1F Right Thunder chest before statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 0),
-                                                                     type=LocationType.THUNDER_CHEST),
-        "Oni Island - 1F Left chest in front of statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 18)),
-        "Oni Island - 1F Right chest in front of statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 17)),
+                                                                     type=LocationType.THUNDER_CHEST,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - 1F Left chest in front of statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 18),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - 1F Right chest in front of statue": LocData(container_check_id(MapIds.ONI_ISLAND_LOWER_INT, 17),location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
     }
 }
 shop_locations = {
     RegionNames.ONI_ISLAND_INTERIOR_ENTRANCE_ROOM: {
-        "Oni Island - Shop Slot 1": LocData(shop_check_id(12, 0), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 2": LocData(shop_check_id(12, 1), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 3": LocData(shop_check_id(12, 2), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 4": LocData(shop_check_id(12, 3), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 5": LocData(shop_check_id(12, 4), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 6": LocData(shop_check_id(12, 5), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 7": LocData(shop_check_id(12, 6), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 8": LocData(shop_check_id(12, 7), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 9": LocData(shop_check_id(12, 8), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 10": LocData(shop_check_id(12, 9), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 11": LocData(shop_check_id(12, 10), type=LocationType.SHOP),
-        "Oni Island - Shop Slot 12": LocData(shop_check_id(12, 11), type=LocationType.SHOP)
+        "Oni Island - Shop Slot 1": LocData(shop_check_id(12, 0), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 2": LocData(shop_check_id(12, 1), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 3": LocData(shop_check_id(12, 2), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 4": LocData(shop_check_id(12, 3), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 5": LocData(shop_check_id(12, 4), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 6": LocData(shop_check_id(12, 5), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 7": LocData(shop_check_id(12, 6), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 8": LocData(shop_check_id(12, 7), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 9": LocData(shop_check_id(12, 8), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 10": LocData(shop_check_id(12, 9), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 11": LocData(shop_check_id(12, 10), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"]),
+        "Oni Island - Shop Slot 12": LocData(shop_check_id(12, 11), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     },
 }

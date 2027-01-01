@@ -27,13 +27,13 @@ events = {
 }
 locations = {
     RegionNames.HIMIKO_PALACE: {
-        "Himiko's Palace - Chest behind elevator": LocData(container_check_id(MapIds.HIMIKO_PALACE, 0)),
+        "Himiko's Palace - Chest behind elevator": LocData(container_check_id(MapIds.HIMIKO_PALACE, 0),location_groups=["locations_arc2","locations_seian","locations_seian_himiko"]),
         # Only spawns if you have Fire tablet
         "Himiko's Palace - Freestanding item before sea of Fire": LocData(container_check_id(MapIds.HIMIKO_PALACE, 1),
-                                                                          required_items_events=["Fire Tablet"])
+                                                                          required_items_events=["Fire Tablet"],location_groups=["locations_arc2","locations_seian","locations_seian_himiko"])
     },
     # Special check
     RegionNames.HIMIKO_CHAMBERS: {
-        "Himiko's Palace - Get Border Key from Queen Himiko": LocData(1000, progress_type=LocationProgressType.EXCLUDED)
+        "Himiko's Palace - Get Border Key from Queen Himiko": LocData(1000, progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_seian","locations_seian_himiko"])
     }
 }

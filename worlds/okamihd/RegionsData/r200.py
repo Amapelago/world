@@ -81,100 +81,100 @@ events = {
 locations = {
     RegionNames.SEIAN_CITY_LECTURE_HALL: {
         "Sei-an City (Aristocratic Quarter) - West chest in lecture hall": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 14)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 14),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - East chest in lecture hall": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 13))
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 13),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_OKUNI: {
         "Sei-an City (Aristocratic Quarter) - Chest in Okuni's house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 21))
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 21),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_ARISTOCRATIC_SICK: {
         "Sei-an City (Aristocratic Quarter) - Freestanding Chest outside Okuni's house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 19)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 19),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest outside Okuni's house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 20), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 20), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Underwater chest east of central bridge": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 41), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 41), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Freestanding Chest outside northeast house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 4)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 4),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest outside northeast house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 5), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 5), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest east of Himiko's palace guards": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 2), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 2), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest behind clock tower": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 3), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 3), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
     },
     RegionNames.SEIAN_CITY_ARISTOCRATIC_NORTH_EAST: {
         "Sei-an City (Aristocratic Quarter) - Chest in northeast house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 40)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 40),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
     },
     RegionNames.SEIAN_CITY_CLOCK_TOWER: {
         "Sei-an City (Aristocratic Quarter) - Thunder Chest in Clock Tower": LocData(
             container_check_id(MapIds.SEIAN_ARISTORATIC, 10), type=LocationType.THUNDER_CHEST_SPECIAL_SOURCE,
-            special_rule=has_portable_thunder_source),
+            special_rule=has_portable_thunder_source,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Chest after thunderbolt": LocData(
             container_check_id(MapIds.SEIAN_ARISTORATIC, 0),
             required_items_events=["Sei-an City(Aristocratic Quarter) - Give Gimmick gear to Gen"],
-            progress_type=LocationProgressType.EXCLUDED),
+            progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Gekigami (Thunderbolt)": LocData(
             brush_check_id(9),
             required_items_events=["Sei-an City(Aristocratic Quarter) - Give Gimmick gear to Gen"],
-            progress_type=LocationProgressType.EXCLUDED)
+            progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_HIMIKO: {
         "Sei-an City (Aristocratic Quarter) - East buried chest behind Himiko's guards": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 7), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 7), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Northeast Freestanding chest in Himiko's palace entrance": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 6)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 6),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Freestanding chest behind Himiko's palace": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 47)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 47),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Chest after deluge": LocData(
             container_check_id(MapIds.SEIAN_ARISTORATIC, 1),
             required_items_events=["Sei-an City (Aristocratic Quarter) - Mourn Himiko"],
-            progress_type=LocationProgressType.EXCLUDED),
+            progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Nuregami (Deluge)": LocData(
             brush_check_id(14),
             required_items_events=["Sei-an City (Aristocratic Quarter) - Mourn Himiko"],
-            progress_type=LocationProgressType.EXCLUDED)
+            progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_TREASURE_WEST: {
         "Sei-an City (Aristocratic Quarter) - Daruma doll inside Himiko's west treasure room": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 48)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 48),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Freestanding chest inside Himiko's west treasure room": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 9)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 9),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
     },
     RegionNames.SEIAN_CITY_TREASURE_EAST: {
         "Sei-an City (Aristocratic Quarter) - West freestanding chest inside Himiko's east treasure room": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 11)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 11),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - West freestanding chest inside Himiko's east treasure room 2": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 8)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 8),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - East freestanding chest inside Himiko's east treasure room": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 12)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 12),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
     },
     RegionNames.SEIAN_CITY_ARISTOCRATIC: {
         "Sei-an City (Aristocratic Quarter) - Chest in Canal near easter water wheel": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 42), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 42), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Chest in Canal near western water wheel": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 30), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 30), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Freestanding chest west of bridge gate": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 28)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 28),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest west of bridge gate": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 29), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 29), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest east of bridge gate": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 15), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 15), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Freestanding chest near guard house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 23)),
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 23),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]),
         "Sei-an City (Aristocratic Quarter) - Buried chest near guard house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 24), type=LocationType.BURIED_CHEST)
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 24), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_GUARDS: {
         "Sei-an City (Aristocratic Quarter) - Chest inside guard house": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 45))
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 45),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"])
     },
     RegionNames.SEIAN_CITY_LAKE: {
         "Sei-an City (Aristocratic Quarter) - Underwater chest in Lake Beewa": LocData(
-            container_check_id(MapIds.SEIAN_ARISTORATIC, 43)
+            container_check_id(MapIds.SEIAN_ARISTORATIC, 43),location_groups=["locations_arc2","locations_seian","locations_seian_aristocratic"]
         )
     }
 }

@@ -19,6 +19,6 @@ events = {
 locations = {
     RegionNames.ONI_ISLAND_NINETAILS: {
         "Oni Island - Ninetails reward": LocData(1010, required_items_events=["Oni Island - Defeat Ninetails"],
-                                                 progress_type=LocationProgressType.EXCLUDED)
+                                                 progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_dungeons","locations_oni"])
     }
 }

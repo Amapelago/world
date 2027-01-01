@@ -15,7 +15,7 @@ events = {
 }
 locations = {
     RegionNames.SEIN_CITY_KIMONO:{
-        "Sei-an City (Commoner's Quarter) - Buried chest in kimono shop" :LocData(container_check_id(MapIds.SEIAN_KIMONO,0))
+        "Sei-an City (Commoner's Quarter) - Buried chest in kimono shop" :LocData(container_check_id(MapIds.SEIAN_KIMONO,0),location_groups=["locations_arc2","locations_seian","locations_seian_commoners"])
     }
 
 }

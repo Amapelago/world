@@ -43,46 +43,46 @@ events = {
 }
 locations = {
     RegionNames.DRAGON_PALACE: {
-        "Dragon Palace - West Clam at entrance 1": LocData(container_check_id(MapIds.DRAGON_PALACE, 3)),
-        "Dragon Palace - West Clam at entrance 2": LocData(container_check_id(MapIds.DRAGON_PALACE, 4)),
-        "Dragon Palace - East Clam at entrance": LocData(container_check_id(MapIds.DRAGON_PALACE, 5)),
-        "Dragon Palace - Chest inside guardhouse": LocData(container_check_id(MapIds.DRAGON_PALACE, 1))
+        "Dragon Palace - West Clam at entrance 1": LocData(container_check_id(MapIds.DRAGON_PALACE, 3),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - West Clam at entrance 2": LocData(container_check_id(MapIds.DRAGON_PALACE, 4),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - East Clam at entrance": LocData(container_check_id(MapIds.DRAGON_PALACE, 5),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Chest inside guardhouse": LocData(container_check_id(MapIds.DRAGON_PALACE, 1),location_groups=["locations_arc2","locations_dragon_palace"])
     },
     RegionNames.DRAGON_PALACE_SPRING: {
-        "Dragon Palace - North Clam near Soothing Spring": LocData(container_check_id(MapIds.DRAGON_PALACE, 10)),
-        "Dragon Palace - West Clam near Soothing Spring": LocData(container_check_id(MapIds.DRAGON_PALACE, 9)),
+        "Dragon Palace - North Clam near Soothing Spring": LocData(container_check_id(MapIds.DRAGON_PALACE, 10),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - West Clam near Soothing Spring": LocData(container_check_id(MapIds.DRAGON_PALACE, 9),location_groups=["locations_arc2","locations_dragon_palace"]),
         "Dragon Palace -Chest on Pillars": LocData(container_check_id(MapIds.DRAGON_PALACE, 2),
                                                    required_brush_techniques=[BrushTechniques.REJUVENATION],
-                                                   required_items_events=["Holy Eagle"]),
+                                                   required_items_events=["Holy Eagle"],location_groups=["locations_arc2","locations_dragon_palace"]),
         "Dragon Palace - Nuregami (Fountain)": LocData(brush_check_id(15), required_items_events=[
-            "Dragon Palace - Restore the soothing spring"]),
+            "Dragon Palace - Restore the soothing spring"],location_groups=["locations_arc2","locations_dragon_palace"]),
         # FIXME: This chest doesn't have a container id !
         "Dragon Palace - Chest after fountain": LocData(1001, required_items_events=[
-            "Dragon Palace - Restore the soothing spring"], progress_type=LocationProgressType.EXCLUDED)
+            "Dragon Palace - Restore the soothing spring"], progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_dragon_palace"])
     },
     RegionNames.DRAGON_PALACE_GARDEN: {
-        "Dragon Palace - East Clam in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 8)),
-        "Dragon Palace - North Clam in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 7)),
-        "Dragon Palace - North Clam on ledge in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 6)),
+        "Dragon Palace - East Clam in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 8),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - North Clam in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 7),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - North Clam on ledge in garden": LocData(container_check_id(MapIds.DRAGON_PALACE, 6),location_groups=["locations_arc2","locations_dragon_palace"]),
         "Dragon Palace - Chest after blooming the dragon's remains": LocData(
             container_check_id(MapIds.DRAGON_PALACE, 0), required_brush_techniques=[BrushTechniques.GREENSPROUT_BLOOM],
-            required_items_events=["Inside the dragon - Get Dragon Orb"])
+            required_items_events=["Inside the dragon - Get Dragon Orb"],location_groups=["locations_arc2","locations_dragon_palace"])
     }
 }
 shop_locations = {
     RegionNames.DRAGON_PALACE: {
-        "Dragon Palace - Ms. Turtle's Shop Slot 1": LocData(shop_check_id(3, 0), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 2": LocData(shop_check_id(3, 1), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 3": LocData(shop_check_id(3, 2), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 4": LocData(shop_check_id(3, 3), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 5": LocData(shop_check_id(3, 4), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 6": LocData(shop_check_id(3, 5), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 7": LocData(shop_check_id(3, 6), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 8": LocData(shop_check_id(3, 7), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 9": LocData(shop_check_id(3, 8), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 10": LocData(shop_check_id(3, 9), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 11": LocData(shop_check_id(3, 10), type=LocationType.SHOP),
-        "Dragon Palace - Ms. Turtle's Shop Slot 12": LocData(shop_check_id(3, 11), type=LocationType.SHOP)
+        "Dragon Palace - Ms. Turtle's Shop Slot 1": LocData(shop_check_id(3, 0), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 2": LocData(shop_check_id(3, 1), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 3": LocData(shop_check_id(3, 2), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 4": LocData(shop_check_id(3, 3), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 5": LocData(shop_check_id(3, 4), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 6": LocData(shop_check_id(3, 5), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 7": LocData(shop_check_id(3, 6), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 8": LocData(shop_check_id(3, 7), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 9": LocData(shop_check_id(3, 8), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 10": LocData(shop_check_id(3, 9), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 11": LocData(shop_check_id(3, 10), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Ms. Turtle's Shop Slot 12": LocData(shop_check_id(3, 11), type=LocationType.SHOP,location_groups=["locations_arc2","locations_dragon_palace"])
     }
 }
 warps = {

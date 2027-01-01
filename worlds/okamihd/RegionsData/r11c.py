@@ -13,8 +13,8 @@ events = {
 }
 locations = {
     RegionNames.DRAGON_PALACE_CAVE: {
-        "Dragon Palace - Chest in treasure cave 1": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 2)),
-        "Dragon Palace - Chest in treasure cave 2": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 1)),
-        "Dragon Palace - Chest in treasure cave 3": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 0)),
+        "Dragon Palace - Chest in treasure cave 1": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 2),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Chest in treasure cave 2": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 1),location_groups=["locations_arc2","locations_dragon_palace"]),
+        "Dragon Palace - Chest in treasure cave 3": LocData(container_check_id(MapIds.DRAGON_PALACE_TREASURE, 0),location_groups=["locations_arc2","locations_dragon_palace"]),
     }
 }

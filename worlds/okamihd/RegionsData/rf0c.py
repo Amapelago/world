@@ -120,116 +120,116 @@ locations = {
     RegionNames.NORTHERN_RYOSHIMA_COAST_UMI: {
         "Northern Ryoshima Coast - Kazegami (Whirlwind)": LocData(
             brush_check_id(7), required_items_events=["Northern Ryoshima Coast - Fish Marlin"],
-            type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED),
+            type=LocationType.CONSTELLATION,progress_type=LocationProgressType.EXCLUDED,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Chest after Whirlwind": LocData(
             container_check_id(MapIds.NORTHERN_RYOSHIMA, 0),
-            required_items_events=["Northern Ryoshima Coast - Fish Marlin"]),
+            required_items_events=["Northern Ryoshima Coast - Fish Marlin"],location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST: {
 
         "Northern Ryoshima Coast - Buried Chest southwest on mainland": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 3), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 3), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest southwest of Umi's restaurant": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 7), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 7), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest on eastern beach mainland": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 8), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 8), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest near Yoichi": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 18), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 18), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest near Tomb cave entrance": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 22), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 22), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - West underwater clam near Umi's restaurant 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 26), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 26), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - West underwater clam near Umi's restaurant 1": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 27), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 27), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - East underwater clam near Umi's restaurant": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 28), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 28), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam near mainland east beach 1 ": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 29), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 29), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam near mainland east beach 2 ": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 30), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 30), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam near mainland east beach 3 ": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 31), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 31), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam near mainland east beach 4 ": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 32), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 32), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater chest in river 1": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 36), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 36), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater chest in river 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 37), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 37), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater chest in river 3": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 39), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 39), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater chest in river 4": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 38), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 38), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest south of ultimate origin mirror": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 42), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 42), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_WATCHERS: {
         "Northern Ryoshima Coast - Buried Chest in watcher's cape": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 5), type=LocationType.BURIED_CHEST)
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 5), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"])
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_SAPLING: {
         "Northern Ryoshima Coast - Buried Chest on guardian sapling island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 9), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 9), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Freestanding Chest on guardian sapling island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 67))
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 67),location_groups=["locations_arc2","locations_northern_ryoshima"])
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_TOMB: {
         "Northern Ryoshima Coast - Chest in Tomb Cave 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 19)),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 19),location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Chest in Tomb Cave 3": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 20)),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 20),location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Chest in Tomb Cave 1": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 21))
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 21),location_groups=["locations_arc2","locations_northern_ryoshima"])
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_MIST_WARP: {
         "Northern Ryoshima Coast - Chest in secret Mist Warp Area": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 33))
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 33),location_groups=["locations_arc2","locations_northern_ryoshima"])
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_CATCALL_NORTH: {
         "Northern Ryoshima Coast - Southern Buried Chest on island north of catcall tower": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 11), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 11), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Northern Buried Chest on island north of catcall tower": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 91), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 91), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_CB2_ISLAND: {
         "Northern Ryoshima Coast - Burning Chest on Cherry Bomb 2 Island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 12), type=LocationType.BURNING_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 12), type=LocationType.BURNING_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_WESTERN_ISLAND: {
         "Northern Ryoshima Coast - Buried Chest on Westernmost island beach": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 17), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 17), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Freestanding Chest on Westernmost island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 24)),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 24),location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on Westernmost island beach 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 75), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 75), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on Westernmost island beach 3": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 76), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 76), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on Westernmost island beach 1": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 77), type=LocationType.UNDERWATER_CHEST_SHALLOW),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 77), type=LocationType.UNDERWATER_CHEST_SHALLOW,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Buried Chest on Westernmost island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 83), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 83), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     RegionNames.NORTHERN_RYOSHIMA_COAST_BANDIT_SPIDER_ISLAND: {
         "Northern Ryoshima Coast - Buried Chest on bandit spider island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 25), type=LocationType.BURIED_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 25), type=LocationType.BURIED_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     },
     # All of these require Orca, even though you can get some without - This is for bot my and the player's sanity
     RegionNames.NORTHERN_RYOSHIMA_COAST_SEA: {
         "Northern Ryoshima Coast - Underwater Clam on rocks west of watcher's cape": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 95), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 95), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks north of Guardian Sapling": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 96), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 96), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks southwest of watcher's cape": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 97), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 97), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks north of bandit spider island": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 98), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 98), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks west of watcher's cape 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 99), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 99), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks between Power Slash 2 and Cherry Bomb 2 Island 1": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 100), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 100), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks between Power Slash 2 and Cherry Bomb 2 Island 2": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 101), type=LocationType.UNDERWATER_CHEST),
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 101), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"]),
         "Northern Ryoshima Coast - Underwater Clam on rocks north of Catcall Tower": LocData(
-            container_check_id(MapIds.NORTHERN_RYOSHIMA, 102), type=LocationType.UNDERWATER_CHEST)
+            container_check_id(MapIds.NORTHERN_RYOSHIMA, 102), type=LocationType.UNDERWATER_CHEST,location_groups=["locations_arc2","locations_northern_ryoshima"])
     }
 }
 warps = {
@@ -246,17 +246,17 @@ warps = {
 }
 shop_locations = {
     RegionNames.NORTHERN_RYOSHIMA_COAST: {
-        "Northern Ryoshima Coast - Shop Slot 1": LocData(shop_check_id(11, 0), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 2": LocData(shop_check_id(11, 1), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 3": LocData(shop_check_id(11, 2), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 4": LocData(shop_check_id(11, 3), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 5": LocData(shop_check_id(11, 4), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 6": LocData(shop_check_id(11, 5), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 7": LocData(shop_check_id(11, 6), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 8": LocData(shop_check_id(11, 7), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 9": LocData(shop_check_id(11, 8), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 10": LocData(shop_check_id(11, 9), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 11": LocData(shop_check_id(11, 10), type=LocationType.SHOP),
-        "Northern Ryoshima Coast - Shop Slot 12": LocData(shop_check_id(11, 11), type=LocationType.SHOP),
+        "Northern Ryoshima Coast - Shop Slot 1": LocData(shop_check_id(11, 0), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 2": LocData(shop_check_id(11, 1), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 3": LocData(shop_check_id(11, 2), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 4": LocData(shop_check_id(11, 3), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 5": LocData(shop_check_id(11, 4), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 6": LocData(shop_check_id(11, 5), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 7": LocData(shop_check_id(11, 6), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 8": LocData(shop_check_id(11, 7), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 9": LocData(shop_check_id(11, 8), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 10": LocData(shop_check_id(11, 9), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 11": LocData(shop_check_id(11, 10), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
+        "Northern Ryoshima Coast - Shop Slot 12": LocData(shop_check_id(11, 11), type=LocationType.SHOP,location_groups=["locations_arc2","locations_northern_ryoshima"]),
     }
 }
